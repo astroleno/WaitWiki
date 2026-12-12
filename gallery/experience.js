@@ -8,12 +8,17 @@
   const SIZES = { small: 360, medium: 520, large: 660 };
   const TYPES = ['wikipedia', 'quotes', 'facts', 'advice', 'catfacts', 'trivia', 'cocktails', 'datafacts', 'gathas'];
   const clamp = (n, lo, hi, fallback) => Number.isFinite(Number(n)) && n !== null && n !== '' && n !== undefined ? Math.min(hi, Math.max(lo, Number(n))) : fallback;
+  function collections(kind) {
+    const themes = kind === 'reading' ? ['观画笔记', '数据看世界', '科学与人文'] : ['乐舞与节庆', '人物与日常', '水岸与远行', '田野与花木'];
+    return [['auto', '自动 · 离线优先'], ['local', '离线精选'], ['daily', '每日精选'], ['favorites', '我的收藏'], ...themes.map(t => [t, t]), ['providers', kind === 'reading' ? '自选阅读来源' : '在线馆藏']];
+  }
   function preferences(v = {}, kind = catalogue.product === 'waitwiki' ? 'reading' : 'art') {
     const reading = kind === 'reading';
     const galleryEnabled = typeof v.galleryEnabled === 'boolean' ? v.galleryEnabled : !reading;
     const oldWidth = galleryEnabled ? SIZES[v.gallerySize] : reading ? { small: 280, medium: 320, large: 400 }[v.cardSize] : SIZES[v.gallerySize];
     const oldDuration = ['10', '20', 'always'].includes(String(v.displayDuration)) ? String(v.displayDuration) : undefined;
     return {
+      collection: collections(kind).some(([key]) => key === v.collection) ? v.collection : 'auto',
       settingsVersion: 2, enabled: v.enabled !== false, showIcon: v.showIcon !== false,
       showArtworkInfo: v.showArtworkInfo !== false, showSourceInfo: v.showSourceInfo !== false,
       galleryEnabled, sceneSelection: reading ? 'bg-027' : scenes.some(s => s.id === v.sceneSelection) ? v.sceneSelection : 'auto',
@@ -120,7 +125,19 @@
       const art = layoutArtwork(this.settings.galleryEnabled ? this.scene : null, d.width, d.height, aspect, this.settings.showArtworkInfo, this.settings.artworkScale);
       for (const [key, value] of Object.entries(art)) if (typeof value === 'number') this.container.style.setProperty('--gallery-art-' + key, value + 'px');
       for (const [key, value] of Object.entries(art.caption)) if (typeof value === 'number') this.container.style.setProperty('--gallery-caption-' + key, value + 'px');
-      if (this.caption) this.caption.hidden = !art.caption.visible;
+      if (this.caption) {
+        this.caption.hidden = !art.caption.visible;
+        const artist = this.caption.querySelector('.companion-artist');
+        if (art.caption.visible && artist?.title && this.content?.title) {
+          const name = artist.title.split(' · ')[0];
+          artist.textContent = name;
+          if (artist.scrollWidth > artist.clientWidth) {
+            const short = name.split(/[·\s]+/u).at(-1);
+            if (short && !/^(?:elder|younger|jr\.?|ii|iii)$/i.test(short)) artist.textContent = short;
+          }
+          this.caption.dataset.credit = this.content.title + '\n' + artist.title;
+        }
+      }
       this.container.dataset.galleryCaptionTone = this.captionTone(art);
     }
     captionTone(art) {
@@ -137,5 +154,5 @@
     }
     destroy() { window.removeEventListener('resize', this.onResize); this.media.removeEventListener('change', this.onAppearance); this.backdrop.onload = this.backdrop.onerror = null; }
   }
-  return { version: 2, scenes, KEYS, SIZES, TYPES, preferences, hash, safeURL, chooseScene, nextScene, dimensions, layoutArtwork, paletteFromImage, Stage };
+  return { version: 2, scenes, KEYS, SIZES, TYPES, collections, preferences, hash, safeURL, chooseScene, nextScene, dimensions, layoutArtwork, paletteFromImage, Stage };
 });

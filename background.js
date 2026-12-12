@@ -36,11 +36,56 @@ async function reading(command, sender) {
     return state;
   });
 }
+let collection;
+async function bundled() {
+  if (!collection) {
+    const path = 'collection/' + (kind === 'art' ? 'works.json' : 'cards.json');
+    const rows = await ContentProviders.get(chrome.runtime.getURL(path));
+    collection = rows.map(row => GalleryReading.curated(row, kind));
+  }
+  return collection;
+}
+async function draw(current) {
+  const G = GalleryExperience, prefs = G.preferences(await chrome.storage.sync.get(null), kind);
+  const choice = prefs.collection;
+  const custom = kind === 'reading' && (prefs.contentTypes.length !== G.TYPES.length || prefs.language !== 'zh');
+  const original = choice === 'providers' || (choice === 'auto' && custom);
+  if (original && kind === 'reading') {
+    const types = prefs.contentTypes;
+    return providers.knowledge(types[Math.floor(Math.random() * types.length)], prefs.language, current);
+  }
+  const rows = original ? await providers.catalogue() : await bundled();
+  if (choice === 'daily') {
+    const now = new Date();
+    const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000 + 719163;
+    const pair = kind === 'art' ? rows : rows.filter(r => Number.isInteger(r.artOrder)).sort((a, b) => a.artOrder - b.artOrder);
+    return pair[day % pair.length];
+  }
+  return enqueue(async () => {
+    const key = 'round_' + (choice === 'auto' ? 'local' : choice);
+    const saved = await chrome.storage.local.get([key, STATE_KEY]);
+    let pool = rows;
+    if (choice === 'favorites') {
+      pool = GalleryReading.normalize(saved[STATE_KEY]).favorites;
+      if (!pool.length) return { ...(saved[STATE_KEY]?.current?.item || rows[0]), notice: '还没有收藏。点爱心将内容加入收藏。' };
+    } else if (!['local', 'auto', 'providers'].includes(choice)) pool = rows.filter(x => x.theme === choice);
+    const result = GalleryReading.draw(pool, saved[key], current);
+    await chrome.storage.local.set({ [key]: result.history });
+    return result.row;
+  });
+}
 async function dispatch(request, sender) {
   if (!ContentProviders.allowedSender(sender, chrome.runtime.id)) throw new Error('Sender denied');
   if (request.action === 'reading') return reading(request, sender);
   if (request.action === 'openOptions') { await chrome.runtime.openOptionsPage(); return true; }
   if (request.action === 'content') {
+    if (request.operation === 'preview') return (await bundled())[0];
+    if (request.operation === 'draw') return draw(typeof request.exclude === 'string' ? request.exclude.slice(0, 400) : '');
+    if (kind === 'art' && request.operation === 'image' && request.id?.startsWith?.('local:')) {
+      const work = (await bundled()).find(item => item.id === request.id);
+      if (!work) throw new Error('Unknown work');
+      return ContentProviders.get(chrome.runtime.getURL('collection/' + work.file), 'image', fetch, 6000000);
+    }
     if (kind === 'art' && request.operation === 'catalogue') return providers.catalogue();
     if (kind === 'art' && request.operation === 'image' && typeof request.id === 'string') return providers.image(request.id, request.pixels);
     if (kind === 'reading' && request.operation === 'knowledge') {

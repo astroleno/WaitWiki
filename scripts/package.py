@@ -17,6 +17,17 @@ for scene in catalogue["scenes"]:
 files = [root / n for n in ("manifest.json", "content.js", "background.js", "providers.js", "styles.css", "popup.html", "popup.js", "options.html", "options.js", "privacy.md", "privacy.html")]
 files += [root / n for n in sorted(set(manifest["icons"].values()) | set(manifest["action"]["default_icon"].values()))]
 files += sorted(p for p in (root / "gallery").rglob("*") if p.is_file())
+index = root / "collection" / ("cards.json" if reading else "works.json")
+rows = json.loads(index.read_text())
+assert len({r["id"] for r in rows}) == len(rows) == (305 if reading else 100)
+files.append(index)
+if not reading:
+    for work in rows:
+        image = index.parent / work["localImageName"]
+        assert image.parent == index.parent and image.suffix in {".jpg", ".webp"}
+        assert hashlib.sha256(image.read_bytes()).hexdigest() == work["imageSHA256"]
+        assert work["reading"]["id"] == work["relatedID"]
+        files.append(image)
 if reading:
     files += [root / n for n in ("local-content.json", "datafacts.csv", "gathas.csv")]
 out = root / "dist" / f"{slug}-{manifest['version']}.zip"

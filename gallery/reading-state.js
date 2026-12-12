@@ -4,7 +4,7 @@
   const text = (v, max) => typeof v === 'string' ? v.slice(0, max) : '';
   function item(v) {
     if (!v || typeof v !== 'object') return null;
-    const out = Object.fromEntries(['id', 'type', 'title', 'artist', 'source', 'content', 'image', 'url', 'license', 'notice'].map(k => [k, text(v[k], k === 'content' ? 20000 : k === 'image' || k === 'url' ? 2048 : 400)]));
+    const out = Object.fromEntries(['id', 'type', 'title', 'artist', 'source', 'summary', 'content', 'image', 'url', 'license', 'notice'].map(k => [k, text(v[k], k === 'content' ? 20000 : k === 'image' || k === 'url' ? 2048 : 400)]));
     if (!out.id || !out.title) return null;
     for (const k of ['url', 'image']) { try { if (out[k] && !['https:', 'http:'].includes(new URL(out[k]).protocol)) out[k] = ''; } catch { out[k] = ''; } }
     return out;
@@ -33,5 +33,31 @@
     }
     return normalize(state);
   }
-  return { empty, item, normalize, reduce };
+  // A round survives service worker suspension and tab changes.
+  function draw(pool, history, current, random = Math.random) {
+    if (!pool.length) throw new Error('Empty collection');
+    const seen = new Set(Array.isArray(history) ? history : []);
+    if (current) seen.add(current);
+    let choices = pool.filter(row => !seen.has(row.id));
+    if (!choices.length) {
+      seen.clear();
+      choices = pool.length === 1 ? pool : pool.filter(row => row.id !== current);
+    }
+    const row = choices[Math.floor(random() * choices.length)];
+    seen.add(row.id);
+    return { row, history: pool.filter(x => seen.has(x.id)).map(x => x.id) };
+  }
+  function curated(row, kind) {
+    if (kind === 'art') return {
+      id: 'local:' + row.id, type: 'art', title: row.title, artist: [row.artist, row.date].filter(Boolean).join(' · '),
+      url: row.objectURL, source: row.collection, license: row.rights, theme: row.theme, file: row.localImageName,
+      summary: row.reading.title, content: row.reading.body
+    };
+    return {
+      id: 'local:' + row.id, type: 'curated', artOrder: row.artOrder, title: row.title, summary: row.summary, content: row.body,
+      source: row.sourceTitle, url: row.sourceURL,
+      theme: row.id.startsWith('sg-') ? '数据看世界' : row.id.startsWith('look-') || row.id === 'met-ukiyoe-printmaking' ? '观画笔记' : '科学与人文'
+    };
+  }
+  return { empty, item, normalize, reduce, draw, curated };
 });

@@ -10,6 +10,7 @@
       this.row('外观', 'appearance', [['system', '跟随系统'], ['light', '白天'], ['dark', '暗夜']]);
       this.row(kind === 'art' ? '展厅背景' : '阅读背景', 'galleryEnabled', 'checkbox');
       if (full) {
+        this.row('内容选择', 'collection', G.collections(kind));
         if (kind === 'art') this.row('场景', 'sceneSelection', [['auto', '每轮适配换景'], ...G.scenes.map(s => [s.id, s.name])]);
         this.row(kind === 'art' ? '展开宽度' : '阅读宽度', 'panelWidth', 'range', { min: kind === 'art' ? 360 : 280, max: 800, step: 10, unit: 'px' });
         if (kind === 'art') this.row('画作占比', 'artworkScale', 'range', { min: .68, max: 1, step: .01, unit: '%' });
@@ -22,7 +23,7 @@
         this.row(kind === 'art' ? '显示画名与作者' : '显示来源', kind === 'art' ? 'showArtworkInfo' : 'showSourceInfo', 'checkbox');
         if (kind === 'reading') {
           this.row('百科语言', 'language', [['zh', '中文'], ['en', 'English'], ['ja', '日本語'], ['fr', 'Français'], ['de', 'Deutsch'], ['es', 'Español']]);
-          const fieldset = document.createElement('fieldset'), legend = document.createElement('legend'); legend.textContent = '阅读内容'; fieldset.append(legend);
+          const fieldset = document.createElement('fieldset'), legend = document.createElement('legend'); legend.textContent = '自选阅读来源（自动模式下，缩小范围后使用所选来源）'; fieldset.append(legend);
           const choices = document.createElement('div'); choices.className = 'content-types';
           for (const [id, name] of Object.entries(TITLES)) {
             const label = document.createElement('label'), input = document.createElement('input'); input.type = 'checkbox'; input.dataset.contentType = id; label.append(input, document.createTextNode(name)); choices.append(label);
@@ -32,6 +33,11 @@
       }
       const note = document.createElement('p'); note.className = 'settings-hint';
       note.textContent = kind === 'reading' ? '背景开启时固定使用混凝土展厅，文字直接显示在背景上。' : '观看中、重开或切换昼夜时，当前画作与背景保持。'; host.append(note);
+      if (full) {
+        const pairing = document.createElement('p'); pairing.className = 'settings-hint';
+        pairing.textContent = '每日精选按本地日期配对同一幅画和短读。两个扩展同时启用时，自动展示轮流出现，全屏时暂停。';
+        host.append(pairing);
+      }
       this.buildPreview();
       host.addEventListener('change', () => { this.value = this.values(); this.update(); Promise.resolve(this.onChange(this.value)).catch(() => { note.textContent = '保存暂不可用，请重试。'; }); });
       host.addEventListener('input', () => this.updateOutputs());
@@ -69,7 +75,7 @@
       if (this.kind !== 'art') return;
       const state = await chrome.runtime.sendMessage({ action: 'reading', operation: 'load' });
       let item = state.value?.current?.item;
-      if (!item) { const result = await chrome.runtime.sendMessage({ action: 'content', operation: 'catalogue' }); item = result.value?.[0]; }
+      if (!item) { const result = await chrome.runtime.sendMessage({ action: 'content', operation: 'preview' }); item = result.value; }
       if (!item) return;
       this.title.textContent = item.title; this.artist.textContent = item.artist;
       const result = await chrome.runtime.sendMessage({ action: 'content', operation: 'image', id: item.id });

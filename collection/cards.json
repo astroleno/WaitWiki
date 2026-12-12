@@ -1,0 +1,2542 @@
+[
+  {
+    "id": "nasa-blue-sky",
+    "title": "为什么晴朗的天空偏蓝？",
+    "summary": "空气中的分子更容易散射蓝光。",
+    "body": "阳光进入大气后，会被气体分子向各个方向散射。蓝光的波长较短，比红光散射得更强，因此从天空各处进入眼睛的光多呈蓝色。日落时阳光穿过更厚的大气，蓝光被大量散出视线，余下的红橙光便更明显。\n\n这里并不是说空气只反射蓝光，而是不同波长的光被散射的程度不同。正午抬头时，我们接受到来自整个天空的散射光；靠近地平线时，光线路径更长，多次散射与地表反射也会让颜色变浅。NASA 还指出，天空颜色取决于行星的大气成分与颗粒，不能把地球经验直接套到所有星球。",
+    "sourceTitle": "NASA Space Place — Why Is the Sky Blue?",
+    "sourceURL": "https://spaceplace.nasa.gov/blue-sky/en/"
+  },
+  {
+    "id": "noaa-bioluminescence",
+    "title": "深海生物怎样自己发光？",
+    "summary": "它们通过体内的化学反应发光。",
+    "body": "生物发光是生物体内化学反应产生的光，深海鱼类、鱿鱼和水母都可能拥有这种能力。海水中的蓝光传播较远，所以许多发光器官呈蓝色。它们可借光寻找食物、吸引配偶或干扰捕食者，但不少功能仍待研究。\n\nNOAA 将这种反应概括为酶与底物参与的发光过程，不同生物使用的化学物质并不相同，说明相似能力可能多次独立演化。研究深海发光并不容易：强光会惊扰动物，观察设备也可能损伤它们敏感的视觉。因此，‘发光有什么用’没有一个适用于所有物种的统一答案。",
+    "sourceTitle": "NOAA Ocean Exploration — Bioluminescence",
+    "sourceURL": "https://oceanexplorer.noaa.gov/facts/bioluminescence.html"
+  },
+  {
+    "id": "nasa-urban-heat-island",
+    "title": "城市为何会形成热岛？",
+    "summary": "路面蓄热、植被减少，城市更难降温。",
+    "body": "道路与屋顶等不透水表面会吸收并储存热量，空调和车辆也会排热；植被减少后，蒸散带来的冷却随之减弱，城区便可能比周边更暖。NASA 介绍的纽约研究显示，增加树冠与植被屋顶可缓解热岛，但效果因地点而异。\n\n热岛不是简单的‘城市颜色太深’。地表材料、建筑形态、人为排热和水分条件共同作用，热浪期间尤其值得关注。研究曾结合 Landsat 热红外数据、土地覆盖与区域气候模型评估方案。植被还能截留雨水，不过植被屋顶也需要结构承重、排水和后期维护，不能只看降温数字。",
+    "sourceTitle": "NASA Earth Observatory — Beating the Heat in the World’s Big Cities",
+    "sourceURL": "https://earthobservatory.nasa.gov/features/GreenRoof"
+  },
+  {
+    "id": "met-ukiyoe-printmaking",
+    "title": "一幅浮世绘由多少人合作？",
+    "summary": "画师、雕师、印师和出版商分工完成。",
+    "body": "江户时代的浮世绘通常不是画师独自完成，而是由设计、雕版、印刷和出版四类专家协作。多色锦绘往往一色一版，还要靠版边的定位记号对齐。出版商选择题材并决定品质，画师则需要依靠雕师与印师实现画面。\n\n大都会艺术博物馆的工艺说明指出，画稿先转到薄纸，再贴到常用樱桃木版上，雕师保留线条与待着色区域。印刷时在木版施墨或颜料，用纸覆盖后摩擦转印。多色作品可使用多达约二十块版；坚韧而吸墨的楮皮纸能承受反复摩擦。最终效果因此既属于设计，也属于整套制作协作。",
+    "sourceTitle": "The Met — Woodblock Prints in the Ukiyo-e Style",
+    "sourceURL": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style",
+    "artOrder": 1
+  },
+  {
+    "id": "nps-sequoia-fire",
+    "title": "巨杉为什么能挺过一些林火？",
+    "summary": "厚树皮能隔热，高树冠也能避开低火。",
+    "body": "成熟巨杉拥有厚而富含纤维的树皮，能够隔热，也不是很容易被点燃；高处的枝条则让部分地表火难以窜入树冠。这些特征帮助它们适应周期性的低至中强度火，但极端高温和严重干旱下的烈焰仍能杀死巨杉。\n\n美国国家公园管理局指出，一些巨杉树皮可厚达约 46 厘米。适应火不等于不怕火：火势强度、燃料堆积、干旱和既往损伤都会改变结果。低强度火还可能清理林下植被，为幼苗带来阳光与裸露土壤；现代管理则需在生态系统需求和高强度野火风险之间谨慎权衡。",
+    "sourceTitle": "U.S. National Park Service — Giant Sequoias",
+    "sourceURL": "https://www.nps.gov/seki/learn/nature/bigtrees.htm"
+  },
+  {
+    "id": "nih-sleep-memory",
+    "title": "睡眠与记忆巩固有什么关系？",
+    "summary": "睡眠有助于稳定新形成的记忆。",
+    "body": "记忆巩固是记忆逐渐稳定的过程，研究认为睡眠会支持新近学习内容的巩固，也为之后的学习作准备。不过，它并非把所有经历原样保存，不同记忆与睡眠阶段的作用仍有争论，因此不能简单理解成睡得越久就记得越多。\n\n相关综述区分了入睡后的记忆加工与清醒时的新信息编码，并讨论慢波睡眠、快速眼动睡眠及脑活动的不同作用。‘睡眠参与记忆巩固’有广泛研究基础，但具体机制、不同任务的效果和因果解释仍在持续检验。把睡眠当作学习与恢复的一部分，比把它宣传成万能的记忆技巧更准确。",
+    "sourceTitle": "NIH / PMC — Memory consolidation during sleep: a facilitator of new learning?",
+    "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618826/"
+  },
+  {
+    "id": "look-met-cypresses-437980",
+    "title": "《柏树》画里的树为什么像在动？",
+    "summary": "顺着树冠上的笔触往上看，再沿云朵的边缘返回。",
+    "body": "顺着树冠上的笔触往上看，再沿云朵的边缘返回。树和天空虽有不同的颜色，却有相似的弯曲线条。\n\n文森特·梵高 · 1889 年 · 纽约大都会艺术博物馆",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437980",
+    "artOrder": 0
+  },
+  {
+    "id": "look-met-madame-x-12127",
+    "title": "《X 夫人》为何会先注意到侧脸？",
+    "summary": "观察深色衣裙、背景和肩颈的明暗差别。",
+    "body": "观察深色衣裙、背景和肩颈的明暗差别。视线沿着肩部移向侧脸，最后落到向画外延伸的目光。\n\n约翰·辛格·萨金特 · 1883–1884 年 · 纽约大都会艺术博物馆",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/12127",
+    "artOrder": 2
+  },
+  {
+    "id": "look-met-10065",
+    "title": "《休憩》 · 人物的姿势让你想起哪种曲线？",
+    "summary": "从肩背沿衣裙向下看，身体像一条放缓的弧线。",
+    "body": "从肩背沿衣裙向下看，身体像一条放缓的弧线。换个方向，从衣裙往回看，目光又会落在脸上。\n\n这件作品的馆藏原题是《Repose》。\n\nJohn White Alexander · 1895\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/10065",
+    "artOrder": 3
+  },
+  {
+    "id": "look-met-10239",
+    "title": "《沉思》 · 手势和目光分别传达了什么？",
+    "summary": "手的姿态能提示紧张或放松，目光则把注意力引到画框内外。",
+    "body": "手的姿态能提示紧张或放松，目光则把注意力引到画框内外。先只看其中一处，再把两处放在一起读。\n\n这件作品的馆藏原题是《Meditation》。\n\nJohn George Brown · ca. 1900–1910\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/10239",
+    "artOrder": 4
+  },
+  {
+    "id": "look-met-10790",
+    "title": "《林中》 · 哪束光把视线引向林子深处？",
+    "summary": "先眯眼看树干之间最亮的空隙。",
+    "body": "先眯眼看树干之间最亮的空隙。近处的暗色像一道门，光线让人感觉门后还有路可走。\n\n这件作品的馆藏原题是《In the Woods》。\n\nAsher Brown Durand · 1855\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/10790",
+    "artOrder": 5
+  },
+  {
+    "id": "look-met-10821",
+    "title": "《舞蹈课》 · 用脚尖的方向猜猜下一拍",
+    "summary": "试着沿脚尖画出几条短线。",
+    "body": "试着沿脚尖画出几条短线。舞者各自朝向不同，视线在这些线条之间跳动，就有了节拍。\n\n这件作品的馆藏原题是《The Dancing Lesson》。\n\nThomas Eakins · 1878\nWatercolor on off-white wove paper",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/10821",
+    "artOrder": 6
+  },
+  {
+    "id": "look-met-11145",
+    "title": "《新田里的老兵》 · 人物的动作如何切开大片麦田？",
+    "summary": "弯下的身体让人想到挥镰的弧线。",
+    "body": "弯下的身体让人想到挥镰的弧线。把这条弧线和麦田的横向铺展放在一起看，能感觉到收割的力度。\n\n这件作品的馆藏原题是《The Veteran in a New Field》。\n\nWinslow Homer · 1865\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/11145",
+    "artOrder": 7
+  },
+  {
+    "id": "look-met-11605",
+    "title": "《缪斯》 · 画中哪些细节令你想到创作的瞬间？",
+    "summary": "把人物的神情和姿态分开观察。",
+    "body": "把人物的神情和姿态分开观察。神情可能是安静的，一个很小的动作却能让人想到接下来要做的事。\n\n这件作品的馆藏原题是《Susan Walker Morse (The Muse)》。\n\nSamuel F. B. Morse · ca. 1836–37\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/11605",
+    "artOrder": 8
+  },
+  {
+    "id": "look-met-12110",
+    "title": "《隐士》 · 人物怎样融入周围的自然？",
+    "summary": "把人物暂时看作一块颜色。",
+    "body": "把人物暂时看作一块颜色。观察这块颜色和周围明暗相接的地方，人物与风景的界线会变得有趣。\n\n这件作品的馆藏原题是《The Hermit (Il solitario)》。\n\nJohn Singer Sargent · 1908\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/12110",
+    "artOrder": 9
+  },
+  {
+    "id": "look-met-13349",
+    "title": "《桃与葡萄》 · 找找两种果皮上不同的反光",
+    "summary": "桃皮上的光更像一片柔雾，葡萄上的高光更小、更集中。",
+    "body": "桃皮上的光更像一片柔雾，葡萄上的高光更小、更集中。光点的边缘能让眼睛分辨绒毛和光滑的果皮。\n\n这件作品的馆藏原题是《Still Life: Peaches and Grapes》。\n\nJohn  A. Woodside · Ca. 1825\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/13349",
+    "artOrder": 10
+  },
+  {
+    "id": "look-met-42562",
+    "title": "《廊上惜别》 · 两道视线之间隔了多少空间？",
+    "summary": "看两个人物之间那块空白。",
+    "body": "看两个人物之间那块空白。沿着目光的方向穿过它，你会发现一段距离也能表达惜别。\n\n这件作品的馆藏原题是《Gentleman Taking Leave of His Lady on a Veranda》。\n\nSuzuki Harunobu · 年代未详\nWoodblock print; ink and color on paper",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/42562",
+    "artOrder": 11
+  },
+  {
+    "id": "look-met-49471",
+    "title": "《洞中静坐》 · 岩石如何围出静坐的空间？",
+    "summary": "先看洞口的轮廓，再看人物占据的面积。",
+    "body": "先看洞口的轮廓，再看人物占据的面积。岩壁越显得厚重，里面那一小块静坐的空间就越安静。\n\n这件作品的馆藏原题是《Meditation in a Cave》。\n\nRen Yu · 年代未详\nHanging scroll; ink and color on paper",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/49471",
+    "artOrder": 12
+  },
+  {
+    "id": "look-met-73646",
+    "title": "《仿古山水》 · 留白在这里充当了天空还是水面？",
+    "summary": "留白的含义随旁边的形状而变。",
+    "body": "留白的含义随旁边的形状而变。靠着山巅时像云气，贴着坡岸时又像水面。\n\n这件作品的馆藏原题是《Landscapes in the styles of old masters》。\n\nGao Cen · 1667\nAlbum of ten leaves; ink and color on silk",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/73646",
+    "artOrder": 13
+  },
+  {
+    "id": "look-met-382544",
+    "title": "《水中的修道院遗迹》 · 倒影如何改变建筑的轮廓？",
+    "summary": "水中倒影把建筑的形状向下延伸。",
+    "body": "水中倒影把建筑的形状向下延伸。看一看倒影中断的地方，那里也勾出了水面。\n\n这件作品的馆藏原题是《Inundated Ruins of a Monastery》。\n\nKarl Blechen · ca. 1824\nPen and black ink, watercolor washes, sgrafitto",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/382544",
+    "artOrder": 14
+  },
+  {
+    "id": "look-met-383409",
+    "title": "《林间瀑布》 · 顺着落水的方向，找找画面的节奏",
+    "summary": "眼睛会沿着落水向下走，在岩石阻挡处稍作停顿。",
+    "body": "眼睛会沿着落水向下走，在岩石阻挡处稍作停顿。几次停顿连起来，就能读出水流的节奏。\n\n这件作品的馆藏原题是《A Waterfall in a Forest at Langhennersdorf》。\n\nChristoph Nathe · late 18th–early 19th century\nBrush and brown ink, watercolor, gouache, over a sketch in graphite",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/383409",
+    "artOrder": 15
+  },
+  {
+    "id": "look-met-436101",
+    "title": "《逃往埃及途中的休息》 · 人物的目光怎样把场景连在一起？",
+    "summary": "人物不必彼此接触，视线也能把他们连成一组。",
+    "body": "人物不必彼此接触，视线也能把他们连成一组。试着从一个人的眼睛出发，看看最后停在哪里。\n\n这件作品的馆藏原题是《The Rest on the Flight into Egypt》。\n\nGerard David · ca. 1512–15\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436101",
+    "artOrder": 16
+  },
+  {
+    "id": "look-met-436141",
+    "title": "《舞蹈教室》 · 舞者之间的空地有多大？",
+    "summary": "舞者之间的空隙给动作留出了下一步的位置。",
+    "body": "舞者之间的空隙给动作留出了下一步的位置。只看这些空隙，也能想象教室里的移动路线。\n\n这件作品的馆藏原题是《The Dancing Class》。\n\nEdgar Degas · ca. 1870\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436141",
+    "artOrder": 17
+  },
+  {
+    "id": "look-met-436267",
+    "title": "《音乐聚会》 · 谁在演奏，谁在倾听？",
+    "summary": "留意手和头朝向不同的人物。",
+    "body": "留意手和头朝向不同的人物。演奏者的手让人想到声音的起点，倾听者的姿态让人想到声音传到了哪里。\n\n这件作品的馆藏原题是《A Musical Party》。\n\nGerbrand van den Eeckhout · early 1650s\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436267",
+    "artOrder": 18
+  },
+  {
+    "id": "look-met-436615",
+    "title": "《宴会》 · 沿着桌面寻找人物之间的联系",
+    "summary": "桌沿是一条可以沿着读的线。",
+    "body": "桌沿是一条可以沿着读的线。视线在器物、手势和面孔间移动，一场宴会就分成了几段小小的交谈。\n\n这件作品的馆藏原题是《A Banquet》。\n\nDirck Hals · 1628\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436615",
+    "artOrder": 19
+  },
+  {
+    "id": "look-met-436679",
+    "title": "《凉亭中的三个人》 · 开口怎样框住远处的景色？",
+    "summary": "凉亭的开口像画中另一个画框。",
+    "body": "凉亭的开口像画中另一个画框。先独立看框里的景色，再把目光退回人物身上，远近感会更明显。\n\n这件作品的馆藏原题是《A Woman and Two Men in an Arbor》。\n\nPieter de Hooch · ca. 1657–58\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436679",
+    "artOrder": 20
+  },
+  {
+    "id": "look-met-437097",
+    "title": "《秋日草垛》 · 草垛的明暗两面各是什么颜色？",
+    "summary": "从亮面移向暗面时，留意色温也在改变。",
+    "body": "从亮面移向暗面时，留意色温也在改变。只比较两处颜色，草垛圆厚的体积就容易看出来。\n\n这件作品的馆藏原题是《Haystacks: Autumn》。\n\nJean-François Millet · ca. 1874\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437097",
+    "artOrder": 21
+  },
+  {
+    "id": "look-met-437175",
+    "title": "《圣母子》 · 两个人物的手势怎样呼应？",
+    "summary": "试着把手势连成一条线。",
+    "body": "试着把手势连成一条线。它会引导目光在两张脸之间往返，让亲近感落在很小的动作上。\n\n这件作品的馆藏原题是《Virgin and Child》。\n\nBartolomé Estebán Murillo · 1670s\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437175",
+    "artOrder": 22
+  },
+  {
+    "id": "look-met-437749",
+    "title": "《露台上的欢聚》 · 谁的动作让画面热闹起来？",
+    "summary": "先找到一个向外伸展的动作，再看看周围谁的身体朝着它。",
+    "body": "先找到一个向外伸展的动作，再看看周围谁的身体朝着它。热闹感往往来自几个人之间的回应。\n\n这件作品的馆藏原题是《Merry Company on a Terrace》。\n\nJan Steen · ca. 1670\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437749",
+    "artOrder": 23
+  },
+  {
+    "id": "look-met-437812",
+    "title": "《乡间舞会》 · 沿着舞步寻找重复的动作",
+    "summary": "把舞者的手臂和脚步分别连成线。",
+    "body": "把舞者的手臂和脚步分别连成线。相似的动作在不同地方重复时，眼睛会自然跟着走。\n\n这件作品的馆藏原题是《A Dance in the Country》。\n\nGiovanni Domenico Tiepolo · ca. 1755\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437812",
+    "artOrder": 24
+  },
+  {
+    "id": "look-met-437900",
+    "title": "《拉沙特尔伯爵夫人》 · 衣料的光泽和皮肤有什么不同？",
+    "summary": "衣褶上的亮处会随折角突然转暗，皮肤上的明暗过渡更缓。",
+    "body": "衣褶上的亮处会随折角突然转暗，皮肤上的明暗过渡更缓。两种光泽让人联想到不同的触感。\n\n这件作品的馆藏原题是《Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)》。\n\nElisabeth Louise Vigée Le Brun · 1789\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437900",
+    "artOrder": 25
+  },
+  {
+    "id": "look-met-437941",
+    "title": "《内米湖远眺》 · 最近的景物如何衬托远方？",
+    "summary": "先看近景最清楚的边缘，再看远方的湖岸。",
+    "body": "先看近景最清楚的边缘，再看远方的湖岸。清晰度的落差让一张平面有了纵深。\n\n这件作品的馆藏原题是《Lake Nemi and Genzano from the Terrace of the Capuchin Monastery》。\n\nRichard Wilson · ca. 1756–57\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437941",
+    "artOrder": 26
+  },
+  {
+    "id": "look-met-437990",
+    "title": "《坐着的农夫》 · 衣服由哪些色块拼成？",
+    "summary": "眯起眼睛，衣褶的细节会先消失。",
+    "body": "眯起眼睛，衣褶的细节会先消失。剩下的明暗色块仍然能让人辨认出坐姿。\n\n这件作品的馆藏原题是《Seated Peasant》。\n\nPaul Cézanne · ca. 1892–96\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437990",
+    "artOrder": 27
+  },
+  {
+    "id": "look-met-438156",
+    "title": "《女子与朱鹭》 · 鸟的轮廓如何呼应人物的身形？",
+    "summary": "试着沿鸟颈和人物的肩颈分别画一条线。",
+    "body": "试着沿鸟颈和人物的肩颈分别画一条线。两条线的弯曲方式会让目光在人物与鸟之间来回移动。\n\n这件作品的馆藏原题是《Young Woman with Ibis》。\n\nEdgar Degas · 1857–58; reworked 1860–62\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/438156",
+    "artOrder": 28
+  },
+  {
+    "id": "look-met-678013",
+    "title": "《休息的老虎》 · 哪些线条表现了松弛下来的力量？",
+    "summary": "顺着脊背的长线看向收起的四肢。",
+    "body": "顺着脊背的长线看向收起的四肢。轮廓安静地落下来，肌肉的体积仍然提示着力量。\n\n这件作品的馆藏原题是《Tiger in Repose》。\n\nAntoine-Louis Barye · ca. 1850–65\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/678013",
+    "artOrder": 29
+  },
+  {
+    "id": "look-met-737764",
+    "title": "《梧桐树下》 · 人物与树干如何分配画面的留白？",
+    "summary": "沿树干向上看，再回到树下人物。",
+    "body": "沿树干向上看，再回到树下人物。竖向的树干划分了空白，人物则给这片空间标出了尺度。\n\n这件作品的馆藏原题是《Woman lost in thought beneath a wutong tree》。\n\nSha Fu · late 19th or early 20th century\nHanging scroll; ink and color on paper",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/737764",
+    "artOrder": 30
+  },
+  {
+    "id": "look-artic-16568",
+    "title": "《睡莲》 · 你能找到水面和天空明确的分界吗？",
+    "summary": "蓝绿水面上散着粉白色的睡莲，倒影与笔触交织，画面没有明确的地平线。",
+    "body": "蓝绿水面上散着粉白色的睡莲，倒影与笔触交织，画面没有明确的地平线。目光可以顺着水面慢慢移动。\n\nClaude Monet · 1906\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/16568",
+    "artOrder": 31
+  },
+  {
+    "id": "look-artic-16571",
+    "title": "《圣拉扎尔车站》 · 蒸汽在什么地方遮住了建筑的边缘？",
+    "summary": "车站的钢铁屋架下，蒸汽散成浅色云团，列车和人群隐约显现。",
+    "body": "车站的钢铁屋架下，蒸汽散成浅色云团，列车和人群隐约显现。坚硬的结构与流动的烟气相互映衬。\n\nClaude Monet · 1877\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/16571",
+    "artOrder": 32
+  },
+  {
+    "id": "look-artic-64818",
+    "title": "《夏末的麦垛》 · 背光处能找到几种颜色？",
+    "summary": "两座麦垛立在浅色田野里，远处低缓的树带和山坡把空间层层展开。",
+    "body": "两座麦垛立在浅色田野里，远处低缓的树带和山坡把空间层层展开。粉紫阴影与暖光让丰收后的原野显得安稳。\n\nClaude Monet · 1890–91\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/64818",
+    "artOrder": 33
+  },
+  {
+    "id": "look-artic-14620",
+    "title": "《普尔维尔的悬崖漫步》 · 哪些笔触让人感到风吹过？",
+    "summary": "两个人站在长满草花的崖顶，远处是蓝色海面和明亮的天空。",
+    "body": "两个人站在长满草花的崖顶，远处是蓝色海面和明亮的天空。细碎的笔触让草木与海风有了轻快的节奏。\n\nClaude Monet · 1882\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/14620",
+    "artOrder": 34
+  },
+  {
+    "id": "look-artic-87088",
+    "title": "《睡莲池》 · 水面上的倒影如何与花叶交织？",
+    "summary": "弧形小桥横跨池塘，树木的倒影、浮叶与花朵铺满水面。",
+    "body": "弧形小桥横跨池塘，树木的倒影、浮叶与花朵铺满水面。深浅不同的绿色把视线围在一处静静的花园里。\n\nClaude Monet · 1900\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/87088",
+    "artOrder": 35
+  },
+  {
+    "id": "look-artic-28560",
+    "title": "《卧室》 · 沿着床和椅子的边缘看，房间有多深？",
+    "summary": "木床、两把椅子和小桌构成一间朴素的卧室。",
+    "body": "木床、两把椅子和小桌构成一间朴素的卧室。蓝色墙面与暖黄家具彼此衬托，倾斜的线条保留着手绘的亲近感。\n\nVincent van Gogh · 1889\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/28560",
+    "artOrder": 36
+  },
+  {
+    "id": "look-artic-27992",
+    "title": "《大碗岛的星期天下午》 · 远看和近看时，颜色怎样变化？",
+    "summary": "河岸的草地上，人们在日光和树影间散步、坐卧。",
+    "body": "河岸的草地上，人们在日光和树影间散步、坐卧。点状色彩组成清晰的人物轮廓，热闹场景里又有一种停驻的秩序。\n\nGeorges Seurat · 1884–86, border added 1888–89\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/27992",
+    "artOrder": 37
+  },
+  {
+    "id": "look-artic-80607",
+    "title": "《自画像》 · 脸部和背景的笔触朝向有什么不同？",
+    "summary": "红棕色胡须与蓝绿色背景相互衬托。",
+    "body": "红棕色胡须与蓝绿色背景相互衬托。短促的彩色笔触环绕面容，目光直接而专注。\n\nVincent van Gogh · 1887\nOil on artist's board, mounted on cradled panel",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/80607",
+    "artOrder": 38
+  },
+  {
+    "id": "look-artic-16487",
+    "title": "《从埃斯塔克遥望马赛湾》 · 海面在远山与屋顶之间占了多大面积？",
+    "summary": "暖色屋顶在前景层叠，蓝色海湾伸向远处的山脉。",
+    "body": "暖色屋顶在前景层叠，蓝色海湾伸向远处的山脉。房屋、海面与山体被整理成稳固而清楚的色块。\n\nPaul Cezanne · c. 1885\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/16487",
+    "artOrder": 39
+  },
+  {
+    "id": "look-artic-14598",
+    "title": "《圣阿德雷斯的海滩》 · 海岸线将视线带向哪里？",
+    "summary": "海滩上停着船只，人们散落在沙岸，远处的海面连向低低的天空。",
+    "body": "海滩上停着船只，人们散落在沙岸，远处的海面连向低低的天空。宽阔的横向空间留出了观看的余地。\n\nClaude Monet · 1867\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/14598",
+    "artOrder": 40
+  },
+  {
+    "id": "look-artic-20684",
+    "title": "《巴黎街道，雨天》 · 湿路面上的亮色从何而来？",
+    "summary": "撑伞的人走过雨中的巴黎街口，湿润路面与建筑向远处展开。",
+    "body": "撑伞的人走过雨中的巴黎街口，湿润路面与建筑向远处展开。前景人物和大片空隙，让都市日常显出疏离而清晰的节奏。\n\nGustave Caillebotte · 1877\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/20684",
+    "artOrder": 41
+  },
+  {
+    "id": "look-artic-111436",
+    "title": "《一篮苹果》 · 试着对齐桌子左右两端的边缘",
+    "summary": "倾斜的果篮、瓶子、盘子与桌布并置在桌面上。",
+    "body": "倾斜的果篮、瓶子、盘子与桌布并置在桌面上。苹果的圆形与布料的折线反复呼应，日常物件形成饱满的构图。\n\nPaul Cezanne · c. 1893\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/111436",
+    "artOrder": 42
+  },
+  {
+    "id": "look-artic-66144",
+    "title": "《比亚里茨灯塔下的岩石》 · 岩石和海浪的边缘有何不同？",
+    "summary": "蓝绿海水拍岸，黄褐岩崖横贯背景，岸边散布白衣人物，笔触松散明快。",
+    "body": "蓝绿海水拍岸，黄褐岩崖横贯背景，岸边散布白衣人物，笔触松散明快。\n\nJoaquín Sorolla y Bastida · 1906\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/66144",
+    "artOrder": 43
+  },
+  {
+    "id": "look-artic-109780",
+    "title": "《冬日之乐》 · 在人群里找一条最有速度感的斜线",
+    "summary": "蓝绿色雪山背景下，雪地上散布众多滑冰者，前景黄衣女子与红衣孩童牵手，色彩对比鲜明。",
+    "body": "蓝绿色雪山背景下，雪地上散布众多滑冰者，前景黄衣女子与红衣孩童牵手，色彩对比鲜明。\n\nGeorge Wesley Bellows · 1914\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/109780",
+    "artOrder": 44
+  },
+  {
+    "id": "look-met-74750",
+    "title": "《庆祝诞辰》 · 色彩如何让你发现人群的中心？",
+    "summary": "黄橙华盖下神像居中，两侧蓝盆绿植与栏杆围合，下方密集人群多着白衣黄橙头巾。",
+    "body": "黄橙华盖下神像居中，两侧蓝盆绿植与栏杆围合，下方密集人群多着白衣黄橙头巾。\n\nRagunath · ca. 1880–1900\nOpaque watercolor and ink on paper",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/74750",
+    "artOrder": 45
+  },
+  {
+    "id": "look-met-45656",
+    "title": "《宫苑婴戏图》 · 从庭院的一角开始，能找到几种游戏？",
+    "summary": "棕褐色绢本上，庭院楼阁与坡地间散布许多嬉戏的孩童，亭中有人物，构图自上而下展开。",
+    "body": "棕褐色绢本上，庭院楼阁与坡地间散布许多嬉戏的孩童，亭中有人物，构图自上而下展开。\n\n佚名 · late 14th–15th century\nHanging scroll; ink and color on silk",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/45656",
+    "artOrder": 46
+  },
+  {
+    "id": "look-artic-71573",
+    "title": "《假日》 · 哪里最能传达休闲的气氛？",
+    "summary": "浅蓝海面与沙滩上，多名穿白衣的孩童在浅水中玩耍，右侧戴黄帽者涉水，构图横向开阔。",
+    "body": "浅蓝海面与沙滩上，多名穿白衣的孩童在浅水中玩耍，右侧戴黄帽者涉水，构图横向开阔。\n\nEdward Henry Potthast · c. 1915\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/71573",
+    "artOrder": 47
+  },
+  {
+    "id": "look-met-925165",
+    "title": "《雅宴》 · 人物的朝向怎样划分不同的小群体？",
+    "summary": "园林石雕旁，数名华服男女聚集，有人弹奏乐器，前景散落花与器物，暖色天空。",
+    "body": "园林石雕旁，数名华服男女聚集，有人弹奏乐器，前景散落花与器物，暖色天空。\n\nLuis Paret y Alcázar · ca. 1772\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/925165",
+    "artOrder": 48
+  },
+  {
+    "id": "look-artic-39479",
+    "title": "《春日与爱》 · 哪一种颜色最能让你想到春天？",
+    "summary": "蓝色海面与晴空占据远景，绿色草坡上散布嬉戏休憩的人物，右侧一棵开花的树，构图开阔明亮。",
+    "body": "蓝色海面与晴空占据远景，绿色草坡上散布嬉戏休憩的人物，右侧一棵开花的树，构图开阔明亮。\n\nFrancesco Paolo Michetti · 1878\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/39479",
+    "artOrder": 49
+  },
+  {
+    "id": "look-artic-97292",
+    "title": "《法国的春天》 · 远景的颜色比近处淡了多少？",
+    "summary": "浅黄墙面房屋与开花的树位于左侧，绿色草地间一条土路向右下延伸，远处是田野与淡色天空。",
+    "body": "浅黄墙面房屋与开花的树位于左侧，绿色草地间一条土路向右下延伸，远处是田野与淡色天空。\n\nRobert William Vonnoh · 1890\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/97292",
+    "artOrder": 50
+  },
+  {
+    "id": "look-artic-46455",
+    "title": "《雄鸡图》 · 花枝如何衬托羽毛的质感？",
+    "summary": "三只雄鸡立于墨石之上，旁有淡粉花枝，右上题款，纸本设色，构图紧凑。",
+    "body": "三只雄鸡立于墨石之上，旁有淡粉花枝，右上题款，纸本设色，构图紧凑。\n\nRen Yi · Qing dynasty (1644–1911)\nHanging scroll; ink and colors on paper",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/46455",
+    "artOrder": 51
+  },
+  {
+    "id": "look-met-436527",
+    "title": "《花开的果园》 · 哪几笔让花枝显得格外轻盈？",
+    "summary": "多株开花的果树，深色扭曲树干，浅色花叶，绿色草地布满白黄小花，天空浅灰。",
+    "body": "多株开花的果树，深色扭曲树干，浅色花叶，绿色草地布满白黄小花，天空浅灰。\n\nVincent van Gogh · 1888\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436527",
+    "artOrder": 52
+  },
+  {
+    "id": "look-artic-107862",
+    "title": "《纽波特的贝利海滩》 · 近处和远处的人影是怎样区分的？",
+    "summary": "左侧草坡与岩岸斜入画面，碧绿海水与礁石占据前景，远处沙滩、房屋与田野延伸至灰蓝天空。",
+    "body": "左侧草坡与岩岸斜入画面，碧绿海水与礁石占据前景，远处沙滩、房屋与田野延伸至灰蓝天空。\n\nChilde Hassam · 1901\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/107862",
+    "artOrder": 53
+  },
+  {
+    "id": "look-artic-59894",
+    "title": "《罗梅尔鼓手》 · 你能从表情猜出乐声的节奏吗？",
+    "summary": "深色衣帽男子居中持碗状器皿，周围数张笑脸簇拥，暖褐与深蓝为主，近景围合构图。",
+    "body": "深色衣帽男子居中持碗状器皿，周围数张笑脸簇拥，暖褐与深蓝为主，近景围合构图。\n\nWorkshop of Frans Hals · c. 1630\nOil on panel",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/59894",
+    "artOrder": 54
+  },
+  {
+    "id": "look-met-54624",
+    "title": "《两个玩金鱼的孩子》 · 孩子们的视线汇聚在哪里？",
+    "summary": "水墨设色绢本，两个孩童俯身趴在大木盆边看水，上方画一只跃起的青蛙，右下有题款。",
+    "body": "水墨设色绢本，两个孩童俯身趴在大木盆边看水，上方画一只跃起的青蛙，右下有题款。\n\nKawanabe Kyōsai 河鍋暁斎 · ca. 1887\nAlbum leaf; ink and color on silk",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/54624",
+    "artOrder": 55
+  },
+  {
+    "id": "look-met-78060",
+    "title": "《游行中的艺伎》 · 服饰的纹样怎样表现行进中的姿态？",
+    "summary": "绢本立轴，盛装女子居中前行，侍从在旁为她撑大伞，身边有两名红衣孩童，人物集中于画面下半部。",
+    "body": "绢本立轴，盛装女子居中前行，侍从在旁为她撑大伞，身边有两名红衣孩童，人物集中于画面下半部。\n\nMiyagawa Isshō · late 1730s–early 1740s\nHanging scroll; ink, color and gold on silk",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/78060",
+    "artOrder": 56
+  },
+  {
+    "id": "look-artic-81555",
+    "title": "《船夫的午餐》 · 桌面上的亮色如何与周围呼应？",
+    "summary": "绿格棚架下三人围坐餐桌，桌上有酒瓶酒杯；背景河面有划艇与对岸建筑，色调以蓝绿为主。",
+    "body": "绿格棚架下三人围坐餐桌，桌上有酒瓶酒杯；背景河面有划艇与对岸建筑，色调以蓝绿为主。\n\nPierre-Auguste Renoir · 1875\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/81555",
+    "artOrder": 57
+  },
+  {
+    "id": "look-artic-64768",
+    "title": "《特拉华河谷》 · 哪些细节让河谷显得开阔？",
+    "summary": "黄绿色草坡自左下斜向延伸，中景有树丛与建筑，远处河谷与城镇，上方大片灰蓝云层。",
+    "body": "黄绿色草坡自左下斜向延伸，中景有树丛与建筑，远处河谷与城镇，上方大片灰蓝云层。\n\nGeorge Inness · c. 1865–75\nOil on artist's board",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/64768",
+    "artOrder": 58
+  },
+  {
+    "id": "look-artic-57191",
+    "title": "《尼罗河上》 · 天空和河水怎样分享水平线？",
+    "summary": "浅蓝灰天空下，尼罗河岸边停着一艘长桅大船，沙滩上散布人群与骆驼，右侧远处有低矮建筑，色调柔和。",
+    "body": "浅蓝灰天空下，尼罗河岸边停着一艘长桅大船，沙滩上散布人群与骆驼，右侧远处有低矮建筑，色调柔和。\n\nEugène Fromentin · 1871\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/57191",
+    "artOrder": 59
+  },
+  {
+    "id": "look-artic-16343",
+    "title": "《静海渔船》 · 静水中的船影和船体有何差别？",
+    "summary": "灰蓝色云层占据大半画面，左侧木制栈桥与人物，右侧帆船静泊，浅滩上两人涉水，整体色调沉静。",
+    "body": "灰蓝色云层占据大半画面，左侧木制栈桥与人物，右侧帆船静泊，浅滩上两人涉水，整体色调沉静。\n\nJan van de Cappelle · 1651\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/16343",
+    "artOrder": 60
+  },
+  {
+    "id": "look-artic-16370",
+    "title": "《河口渔船》 · 船帆在天空中划出了哪些形状？",
+    "summary": "灰蓝天空占据大半，厚重云层低垂；水面平静，右侧大帆船与远处小帆船点缀，左下人物在船边活动。",
+    "body": "灰蓝天空占据大半，厚重云层低垂；水面平静，右侧大帆船与远处小帆船点缀，左下人物在船边活动。\n\nJan van Goyen · 1633\nOil on panel",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/16370",
+    "artOrder": 61
+  },
+  {
+    "id": "look-artic-25806",
+    "title": "《热那亚风景》 · 找一条从近景通往城市的路线",
+    "summary": "前景深绿树丛与坡地，中景密集浅色建筑群，远处蓝色海面与淡色山影，天空灰白。",
+    "body": "前景深绿树丛与坡地，中景密集浅色建筑群，远处蓝色海面与淡色山影，天空灰白。\n\nJean Baptiste Camille Corot · 1834\nOil on paper, mounted on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/25806",
+    "artOrder": 62
+  },
+  {
+    "id": "look-artic-152747",
+    "title": "《缅因州约克港》 · 港湾的轮廓怎样引导视线？",
+    "summary": "灰黄薄雾中一轮淡日悬于水面，三艘帆船静立，近景为苔绿礁石与浅滩，远岸树影朦胧。",
+    "body": "灰黄薄雾中一轮淡日悬于水面，三艘帆船静立，近景为苔绿礁石与浅滩，远岸树影朦胧。\n\nMartin Johnson Heade · 1877\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/152747",
+    "artOrder": 63
+  },
+  {
+    "id": "look-artic-109693",
+    "title": "《迪朗斯河畔》 · 河岸边最醒目的色彩来自哪里？",
+    "summary": "浅蓝天空下，左侧绿丘与崖壁，中景浅黄沙洲，前景平静水面，点缀细小人物与石块。",
+    "body": "浅蓝天空下，左侧绿丘与崖壁，中景浅黄沙洲，前景平静水面，点缀细小人物与石块。\n\nPaul Camille Guigou · 1864\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/109693",
+    "artOrder": 64
+  },
+  {
+    "id": "look-artic-181702",
+    "title": "《河畔牧人与牛群》 · 牛群为辽阔的风景提供了怎样的尺度？",
+    "summary": "左侧牧人持杖立于牛群旁，前景有卧牛与羊；中景河流、帆船，远处城镇与塔楼；天空占大半，色调灰黄。",
+    "body": "左侧牧人持杖立于牛群旁，前景有卧牛与羊；中景河流、帆船，远处城镇与塔楼；天空占大半，色调灰黄。\n\nAelbert Cuyp · c. 1643–c. 1645\nOil on panel",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/181702",
+    "artOrder": 65
+  },
+  {
+    "id": "look-artic-153993",
+    "title": "《日出时的海崖》 · 晨光先照亮了崖壁的哪一面？",
+    "summary": "左侧绿色悬崖与浅色沙滩斜向延伸，右侧灰蓝海面与淡黄晨空相接，构图开阔平缓。",
+    "body": "左侧绿色悬崖与浅色沙滩斜向延伸，右侧灰蓝海面与淡黄晨空相接，构图开阔平缓。\n\nGustave Courbet · 1865\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/153993",
+    "artOrder": 66
+  },
+  {
+    "id": "look-artic-73054",
+    "title": "《卢瓦尔河》 · 看水面的短笔触怎样表现流动",
+    "summary": "浅灰蓝天空下，左侧枯树与河岸小径，一人独立；河面停泊小舟，对岸成排灰绿树木倒映水中，右下角签名Sisley。",
+    "body": "浅灰蓝天空下，左侧枯树与河岸小径，一人独立；河面停泊小舟，对岸成排灰绿树木倒映水中，右下角签名Sisley。\n\nAlfred Sisley · 1896\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/73054",
+    "artOrder": 67
+  },
+  {
+    "id": "look-artic-145805",
+    "title": "《岩岸》 · 海岸的坚硬与海水的柔软如何并置？",
+    "summary": "左侧棕褐岩石海岸伸入灰蓝海面，远处有白色小帆船与礁石，天空灰绿占大半，前景为沙地与深色石块。",
+    "body": "左侧棕褐岩石海岸伸入灰蓝海面，远处有白色小帆船与礁石，天空灰绿占大半，前景为沙地与深色石块。\n\nJohn Frederick Kensett · c. 1860\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/145805",
+    "artOrder": 68
+  },
+  {
+    "id": "look-artic-16682",
+    "title": "《湖畔茅亭春景》 · 茅亭如何提示远山的尺度？",
+    "summary": "绢本设色，棕黄基调。",
+    "body": "绢本设色，棕黄基调。右侧松树斜出，下临坡石茅亭；左侧湖面开阔，远处山峦与塔影隐约。\n\nSchool of Sesshu · late 15th century\nAlbum leaf mounted as a hanging scroll; ink and light colors on silk",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/16682",
+    "artOrder": 69
+  },
+  {
+    "id": "look-artic-495",
+    "title": "《海岸景色》 · 沿着海平线寻找最小的船影",
+    "summary": "灰黄云层占据大半画面，多艘帆船泊于平静水面，岸边数人劳作，色调偏暖灰。",
+    "body": "灰黄云层占据大半画面，多艘帆船泊于平静水面，岸边数人劳作，色调偏暖灰。\n\nReinier Nooms, called Zeeman · c. 1655\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/495",
+    "artOrder": 70
+  },
+  {
+    "id": "look-artic-12895",
+    "title": "《皮尔纳城与堡垒》 · 城中哪些建筑打破了屋顶的节奏？",
+    "summary": "土路自前景延伸至远处，左侧红顶房屋与石碑，中央浅色山墙建筑，右侧石墙与远处高地城堡，天空淡蓝多云。",
+    "body": "土路自前景延伸至远处，左侧红顶房屋与石碑，中央浅色山墙建筑，右侧石墙与远处高地城堡，天空淡蓝多云。\n\nBernardo Bellotto · c. 1760\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/12895",
+    "artOrder": 71
+  },
+  {
+    "id": "look-artic-14556",
+    "title": "《奥维尔全景》 · 远处的房屋如何简化成几何形状？",
+    "summary": "俯瞰视角下密集的浅色房屋与蓝灰屋顶散布于绿树间，远处田野与灰蓝天空相接，笔触粗放。",
+    "body": "俯瞰视角下密集的浅色房屋与蓝灰屋顶散布于绿树间，远处田野与灰蓝天空相接，笔触粗放。\n\nPaul Cezanne · 1873–75\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/14556",
+    "artOrder": 72
+  },
+  {
+    "id": "look-cma-688823",
+    "title": "《舞蹈女神》 · 衣褶如何延续身体的动作？",
+    "summary": "女子身穿粉橙色长裙，头戴花饰，举纱起舞；背景为暗色树林与灰蓝天空，人物居中偏左。",
+    "body": "女子身穿粉橙色长裙，头戴花饰，举纱起舞；背景为暗色树林与灰蓝天空，人物居中偏左。\n\nAngelica Kauffmann · c. 1780\noil on canvas",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/2025.3",
+    "artOrder": 73
+  },
+  {
+    "id": "look-cma-154040",
+    "title": "《百虫庆典》 · 细看小小的主角们各自在做什么",
+    "summary": "米黄纸本上以墨线绘众多拟人小虫，围绕中央大瓜与绳索奔跑拉扯，右上有题字。",
+    "body": "米黄纸本上以墨线绘众多拟人小虫，围绕中央大瓜与绳索奔跑拉扯，右上有题字。\n\nMotsurin Jōtō · c. 1615–1868\nHanging scroll; ink on paper",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1988.16",
+    "artOrder": 74
+  },
+  {
+    "id": "look-met-437257",
+    "title": "《贝宗的集市》 · 哪处人物聚集得最密？",
+    "summary": "蓝天白云下，大树与村舍间聚集众多人物，中央一对男女起舞，前景有人席地休息，色调以蓝绿与暖褐为主。",
+    "body": "蓝天白云下，大树与村舍间聚集众多人物，中央一对男女起舞，前景有人席地休息，色调以蓝绿与暖褐为主。\n\nJean-Baptiste Joseph Pater · ca. 1733\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437257",
+    "artOrder": 75
+  },
+  {
+    "id": "look-cma-136759",
+    "title": "《百子嬉戏图》 · 细看画里游戏的不同分组",
+    "summary": "圆形画幅内，庭院围栏与树石之间散布大量孩童，多着浅色衣、点缀红绿，构图密集而活泼。",
+    "body": "圆形画幅内，庭院围栏与树石之间散布大量孩童，多着浅色衣、点缀红绿，构图密集而活泼。\n\nSu Hanchen · 1100s–1200s\nAlbum leaf; ink and color on silk",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1961.261",
+    "artOrder": 76
+  },
+  {
+    "id": "look-cma-94605",
+    "title": "《婴戏图》 · 人物姿态怎样让你判断游戏的规则？",
+    "summary": "绢本设色，众多孩童着彩衣在庭院中嬉戏，有举旗、敲鼓、观鱼等动作，构图横向展开。",
+    "body": "绢本设色，众多孩童着彩衣在庭院中嬉戏，有举旗、敲鼓、观鱼等动作，构图横向展开。\n\nXia Kui · 1508\nhanging scroll; ink and color on silk",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1915.110",
+    "artOrder": 77
+  },
+  {
+    "id": "look-cma-156111",
+    "title": "《运砂节》 · 人群怎样组成一条行进路线？",
+    "summary": "淡黄绢地上，远景山丘与海，中景密集人群抬着红黄彩饰与长杆游行，色彩鲜艳，构图由远及近层层铺开。",
+    "body": "淡黄绢地上，远景山丘与海，中景密集人群抬着红黄彩饰与长杆游行，色彩鲜艳，构图由远及近层层铺开。\n\nSakai Basai · 1856\nhanging scroll; ink and color on silk",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1991.44",
+    "artOrder": 78
+  },
+  {
+    "id": "look-cma-148965",
+    "title": "《乡村节庆》 · 建筑前的空地如何成为舞台？",
+    "summary": "土黄与棕色调的村舍前广场，人群聚集跳舞饮酒，右侧有茅草屋顶房屋与猪，天空多云。",
+    "body": "土黄与棕色调的村舍前广场，人群聚集跳舞饮酒，右侧有茅草屋顶房屋与猪，天空多云。\n\nDavid Teniers · c. 1646–50\noil on canvas",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1977.122",
+    "artOrder": 79
+  },
+  {
+    "id": "look-cma-152443",
+    "title": "《春日舞景》 · 衣袖之间有什么重复的图形？",
+    "summary": "绢本设色，土黄底色。",
+    "body": "绢本设色，土黄底色。左侧数人围鼓起舞，右侧店铺内有人坐观，中景松树与远山，构图横向展开。\n\nHishikawa Moronobu · mid- to late 1600s\nhanging scroll; ink and color on silk",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1985.270",
+    "artOrder": 80
+  },
+  {
+    "id": "look-cma-117774",
+    "title": "《亭中舞者》 · 建筑的直线如何衬托舞者的曲线？",
+    "summary": "石柱拱门框出庭院景致，左侧一对男女起舞，右侧人群围坐交谈，色调柔和偏暖，构图左右呼应。",
+    "body": "石柱拱门框出庭院景致，左侧一对男女起舞，右侧人群围坐交谈，色调柔和偏暖，构图左右呼应。\n\nJean-Baptiste Pater · 1720s\noil on canvas",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1938.392",
+    "artOrder": 81
+  },
+  {
+    "id": "look-cma-125949",
+    "title": "《音乐与舞蹈》 · 画家怎样让静止的形象产生节拍？",
+    "summary": "浅蓝天空下，五个裸体小童围绕石雕喷泉嬉戏，左侧两人持花环与鼓，右侧三人起舞，色调柔和明亮。",
+    "body": "浅蓝天空下，五个裸体小童围绕石雕喷泉嬉戏，左侧两人持花环与鼓，右侧三人起舞，色调柔和明亮。\n\nFrançois Boucher · 1740s\noil on canvas",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1948.181.1",
+    "artOrder": 82
+  },
+  {
+    "id": "look-met-922227",
+    "title": "《玻璃杯中的花束》 · 留意透明杯身上最亮的几个光点",
+    "summary": "深色圆腹玻璃瓶中插满郁金香、鸢尾、玫瑰等花卉，蓝天下有淡远风景，台面上有蝴蝶与落花。",
+    "body": "深色圆腹玻璃瓶中插满郁金香、鸢尾、玫瑰等花卉，蓝天下有淡远风景，台面上有蝴蝶与落花。\n\nAmbrosius Bosschaert the Elder · ca. 1620\nOil on wood",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/922227",
+    "artOrder": 83
+  },
+  {
+    "id": "look-met-437865",
+    "title": "《狩猎小憩》 · 哪些姿态暗示旅途刚刚停下？",
+    "summary": "林间空地上一群男女围坐野餐，中央蓝衣黄裙女子醒目，左侧有马车与马匹，右侧人物斜卧，色调蓝绿暖黄。",
+    "body": "林间空地上一群男女围坐野餐，中央蓝衣黄裙女子醒目，左侧有马车与马匹，右侧人物斜卧，色调蓝绿暖黄。\n\nCarle (Charles André) Vanloo · ca. 1737\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437865",
+    "artOrder": 84
+  },
+  {
+    "id": "look-met-436175",
+    "title": "《花篮》 · 花朵朝哪些方向伸出篮子？",
+    "summary": "绿叶拱形框住远景树林，前景花篮倾倒，各色花朵铺散于地面，左侧有红色植物。",
+    "body": "绿叶拱形框住远景树林，前景花篮倾倒，各色花朵铺散于地面，左侧有红色植物。\n\nEugène Delacroix · 1848–49\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436175",
+    "artOrder": 85
+  },
+  {
+    "id": "look-met-438012",
+    "title": "《菊花》 · 相邻的花瓣是靠线条还是颜色分开的？",
+    "summary": "深色圆腹花瓶置于浅色台面，瓶中插满黄、白、橙红菊花，花束呈扇形占据画面中央，背景为暗褐色。",
+    "body": "深色圆腹花瓶置于浅色台面，瓶中插满黄、白、橙红菊花，花束呈扇形占据画面中央，背景为暗褐色。右下角有签名。\n\nAuguste Renoir · 1881\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/438012",
+    "artOrder": 86
+  },
+  {
+    "id": "look-cma-135480",
+    "title": "《卖苹果的人》 · 苹果的颜色在别处还有呼应吗？",
+    "summary": "林间空地，左侧蓝裙女子提篮俯身，中间白衣戴帽女子与红衣孩童，右侧蓝衣戴帽孩童，前景小狗，绿树环绕。",
+    "body": "林间空地，左侧蓝裙女子提篮俯身，中间白衣戴帽女子与红衣孩童，右侧蓝衣戴帽孩童，前景小狗，绿树环绕。\n\nPierre-Auguste Renoir · c. 1890\noil on fabric",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1958.47",
+    "artOrder": 87
+  },
+  {
+    "id": "look-met-436927",
+    "title": "《假面舞会》 · 服装和面具如何改变人物的神情？",
+    "summary": "室内大厅，粉红大理石柱与花环装饰，中央小喷泉；前景宾客围桌而坐，左侧一对男女起舞，右侧棕榈盆栽，色彩明丽。",
+    "body": "室内大厅，粉红大理石柱与花环装饰，中央小喷泉；前景宾客围桌而坐，左侧一对男女起舞，右侧棕榈盆栽，色彩明丽。\n\nRaimundo de Madrazo y Garreta · 1909\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/436927",
+    "artOrder": 88
+  },
+  {
+    "id": "look-met-437779",
+    "title": "《农人的歌舞宴会》 · 寻找画面中最热闹的一组人物",
+    "summary": "暖色天空下，村舍与大树前人群围聚起舞，前景有人席地饮酒，远处田野与教堂塔楼。",
+    "body": "暖色天空下，村舍与大树前人群围聚起舞，前景有人席地饮酒，远处田野与教堂塔楼。\n\nDavid Teniers the Younger · ca. 1660\nOil on canvas",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/437779",
+    "artOrder": 89
+  },
+  {
+    "id": "look-artic-79037",
+    "title": "《多米尼克岛罗索河畔》 · 河岸上的活动如何分布？",
+    "summary": "蓝天白云下绿色河谷，河流横贯中景，两岸散布小人物与房屋，远山起伏。",
+    "body": "蓝天白云下绿色河谷，河流横贯中景，两岸散布小人物与房屋，远山起伏。\n\nAgostino Brunias · 1770–80\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/79037",
+    "artOrder": 90
+  },
+  {
+    "id": "look-met-845161",
+    "title": "《曲水兰亭》 · 顺着水的方向，找出人物的排列方式",
+    "summary": "青绿山水立轴，远峰云雾，中景亭台瀑布，溪流蜿蜒，众多小人物沿岸列坐，下方拱桥，设色清雅。",
+    "body": "青绿山水立轴，远峰云雾，中景亭台瀑布，溪流蜿蜒，众多小人物沿岸列坐，下方拱桥，设色清雅。\n\nHara Zaichū · 1829\nHanging scroll; ink and color on silk",
+    "sourceTitle": "纽约大都会艺术博物馆",
+    "sourceURL": "https://www.metmuseum.org/art/collection/search/845161",
+    "artOrder": 91
+  },
+  {
+    "id": "look-cma-125946",
+    "title": "《秋千》 · 哪些线条能让人感到摆动的弧度？",
+    "summary": "浅色边框内绘秋林秋千，蓝衣黄裙女子荡起，红衣男子伸手相迎，上方有公鸡与蓝鸟装饰。",
+    "body": "浅色边框内绘秋林秋千，蓝衣黄裙女子荡起，红衣男子伸手相迎，上方有公鸡与蓝鸟装饰。\n\nNicolas Lancret · c. 1723–27\noil on canvas",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1948.176.5",
+    "artOrder": 92
+  },
+  {
+    "id": "look-cma-108806",
+    "title": "《摘苹果的人》 · 三个人的动作怎样连成一段故事？",
+    "summary": "三位女性在茂密果园中采摘苹果，一人提篮，一人伸手摘果，一人坐地捧果；黄绿枝叶与粉蓝衣色交织，构图紧凑。",
+    "body": "三位女性在茂密果园中采摘苹果，一人提篮，一人伸手摘果，一人坐地捧果；黄绿枝叶与粉蓝衣色交织，构图紧凑。\n\nKarl Anderson · 1912\noil on canvas",
+    "sourceTitle": "克利夫兰艺术博物馆",
+    "sourceURL": "https://clevelandart.org/art/1926.485",
+    "artOrder": 93
+  },
+  {
+    "id": "look-artic-110982",
+    "title": "《瓶花》 · 仔细看花瓣与背景相接的位置",
+    "summary": "棕褐色花瓶插满红、蓝、白、粉色花朵与枝叶，数只蝴蝶环绕飞舞，背景为灰绿褐色晕染，构图居中。",
+    "body": "棕褐色花瓶插满红、蓝、白、粉色花朵与枝叶，数只蝴蝶环绕飞舞，背景为灰绿褐色晕染，构图居中。\n\nOdilon Redon · 1905\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/110982",
+    "artOrder": 94
+  },
+  {
+    "id": "look-artic-185775",
+    "title": "《佛罗伦萨郊外的别墅》 · 从庭园到远方经过了几层空间？",
+    "summary": "暖黄色天空占据大半，左侧石墙与伞状松树，前景孔雀立于草地，远处山峦与微小人物。",
+    "body": "暖黄色天空占据大半，左侧石墙与伞状松树，前景孔雀立于草地，远处山峦与微小人物。\n\nRichard Parkes Bonington · 1826\nOil on millboard, mounted on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/185775",
+    "artOrder": 95
+  },
+  {
+    "id": "look-artic-180711",
+    "title": "《萨莱诺湾》 · 天光与海面之间的色调怎样过渡？",
+    "summary": "暖金色天光笼罩海面，右侧高耸岩崖与远处礁石形成层次，左下小帆船点缀，前景暗色岩石压边。",
+    "body": "暖金色天光笼罩海面，右侧高耸岩崖与远处礁石形成层次，左下小帆船点缀，前景暗色岩石压边。\n\nJoseph Wright of Derby · 1783–85\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/180711",
+    "artOrder": 96
+  },
+  {
+    "id": "look-artic-81535",
+    "title": "《风平浪静的海景》 · 画家如何表现海面微小的起伏？",
+    "summary": "青绿色海面占据大半，多艘深色帆船散布，右侧蒸汽船喷出灰烟，天空淡蓝多云。",
+    "body": "青绿色海面占据大半，多艘深色帆船散布，右侧蒸汽船喷出灰烟，天空淡蓝多云。\n\nÉdouard Manet · 1864\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/81535",
+    "artOrder": 97
+  },
+  {
+    "id": "look-artic-238272",
+    "title": "《遥望纳尔登》 · 远处的城市在天际线上有多高？",
+    "summary": "灰蓝阴云占据大半画面，左侧土坡大树与人物，中景河岸人群劳作，远处教堂塔楼、风车与帆船，色调柔和偏灰褐。",
+    "body": "灰蓝阴云占据大半画面，左侧土坡大树与人物，中景河岸人群劳作，远处教堂塔楼、风车与帆船，色调柔和偏灰褐。\n\nSalomon van Ruysdael · 1642\nOil on panel",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/238272",
+    "artOrder": 98
+  },
+  {
+    "id": "look-artic-64715",
+    "title": "《夏日阵雨后》 · 空气中的湿意藏在哪些颜色里？",
+    "summary": "绿色草地与土路延伸至远处，几株树居中，右侧彩虹斜落，远处有房屋，天空云层透光。",
+    "body": "绿色草地与土路延伸至远处，几株树居中，右侧彩虹斜落，远处有房屋，天空云层透光。\n\nGeorge Inness · 1894\nOil on canvas",
+    "sourceTitle": "芝加哥艺术博物馆",
+    "sourceURL": "https://www.artic.edu/artworks/64715",
+    "artOrder": 99
+  },
+  {
+    "id": "sg-internet_users-chn",
+    "title": "中国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 59.2%，比 2005 年增加50.68 个百分点。",
+    "body": "2018 年约为 59.2%，比 2005 年增加50.68 个百分点。\n\n2005 年为 8.52%，到 2010 年为 34.3%，2018 年为 59.2%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-jpn",
+    "title": "日本 · 有多少人使用互联网？",
+    "summary": "2018 年约为 88.7%，比 2005 年增加21.8 个百分点。",
+    "body": "2018 年约为 88.7%，比 2005 年增加21.8 个百分点。\n\n2005 年为 66.9%，到 2010 年为 78.2%，2018 年为 88.7%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-kor",
+    "title": "韩国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 96%，比 2005 年增加22.5 个百分点。",
+    "body": "2018 年约为 96%，比 2005 年增加22.5 个百分点。\n\n2005 年为 73.5%，到 2010 年为 83.7%，2018 年为 96%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-ind",
+    "title": "印度 · 有多少人使用互联网？",
+    "summary": "2018 年约为 20.1%，比 2005 年增加17.71 个百分点。",
+    "body": "2018 年约为 20.1%，比 2005 年增加17.71 个百分点。\n\n2005 年为 2.39%，到 2010 年为 7.5%，2018 年为 20.1%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-idn",
+    "title": "印度尼西亚 · 有多少人使用互联网？",
+    "summary": "2018 年约为 39.9%，比 2005 年增加36.3 个百分点。",
+    "body": "2018 年约为 39.9%，比 2005 年增加36.3 个百分点。\n\n2005 年为 3.6%，到 2010 年为 10.9%，2018 年为 39.9%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-tha",
+    "title": "泰国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 56.8%，比 2005 年增加41.8 个百分点。",
+    "body": "2018 年约为 56.8%，比 2005 年增加41.8 个百分点。\n\n2005 年为 15%，到 2010 年为 22.4%，2018 年为 56.8%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-vnm",
+    "title": "越南 · 有多少人使用互联网？",
+    "summary": "2018 年约为 69.8%，比 2005 年增加57.1 个百分点。",
+    "body": "2018 年约为 69.8%，比 2005 年增加57.1 个百分点。\n\n2005 年为 12.7%，到 2010 年为 30.7%，2018 年为 69.8%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-aus",
+    "title": "澳大利亚 · 有多少人使用互联网？",
+    "summary": "2018 年约为 90%，比 2005 年增加27 个百分点。",
+    "body": "2018 年约为 90%，比 2005 年增加27 个百分点。\n\n2005 年为 63%，到 2010 年为 76%，2018 年为 90%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-nzl",
+    "title": "新西兰 · 有多少人使用互联网？",
+    "summary": "2018 年约为 89%，比 2005 年增加26.3 个百分点。",
+    "body": "2018 年约为 89%，比 2005 年增加26.3 个百分点。\n\n2005 年为 62.7%，到 2010 年为 80.5%，2018 年为 89%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-usa",
+    "title": "美国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 88.5%，比 2005 年增加20.5 个百分点。",
+    "body": "2018 年约为 88.5%，比 2005 年增加20.5 个百分点。\n\n2005 年为 68%，到 2010 年为 71.7%，2018 年为 88.5%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-can",
+    "title": "加拿大 · 有多少人使用互联网？",
+    "summary": "2018 年约为 94.6%，比 2005 年增加22.9 个百分点。",
+    "body": "2018 年约为 94.6%，比 2005 年增加22.9 个百分点。\n\n2005 年为 71.7%，到 2010 年为 80.3%，2018 年为 94.6%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-bra",
+    "title": "巴西 · 有多少人使用互联网？",
+    "summary": "2018 年约为 70.4%，比 2005 年增加49.4 个百分点。",
+    "body": "2018 年约为 70.4%，比 2005 年增加49.4 个百分点。\n\n2005 年为 21%，到 2010 年为 40.7%，2018 年为 70.4%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-mex",
+    "title": "墨西哥 · 有多少人使用互联网？",
+    "summary": "2018 年约为 56.7%，比 2005 年增加39.5 个百分点。",
+    "body": "2018 年约为 56.7%，比 2005 年增加39.5 个百分点。\n\n2005 年为 17.2%，到 2010 年为 31.1%，2018 年为 56.7%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-arg",
+    "title": "阿根廷 · 有多少人使用互联网？",
+    "summary": "2018 年约为 77.7%，比 2005 年增加60 个百分点。",
+    "body": "2018 年约为 77.7%，比 2005 年增加60 个百分点。\n\n2005 年为 17.7%，到 2010 年为 45%，2018 年为 77.7%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-gbr",
+    "title": "英国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 90.7%，比 2005 年增加20.7 个百分点。",
+    "body": "2018 年约为 90.7%，比 2005 年增加20.7 个百分点。\n\n2005 年为 70%，到 2010 年为 85%，2018 年为 90.7%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-fra",
+    "title": "法国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 82%，比 2005 年增加39.1 个百分点。",
+    "body": "2018 年约为 82%，比 2005 年增加39.1 个百分点。\n\n2005 年为 42.9%，到 2010 年为 77.3%，2018 年为 82%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-deu",
+    "title": "德国 · 有多少人使用互联网？",
+    "summary": "2018 年约为 87%，比 2005 年增加18.3 个百分点。",
+    "body": "2018 年约为 87%，比 2005 年增加18.3 个百分点。\n\n2005 年为 68.7%，到 2010 年为 82%，2018 年为 87%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-esp",
+    "title": "西班牙 · 有多少人使用互联网？",
+    "summary": "2018 年约为 86.1%，比 2005 年增加38.2 个百分点。",
+    "body": "2018 年约为 86.1%，比 2005 年增加38.2 个百分点。\n\n2005 年为 47.9%，到 2010 年为 65.8%，2018 年为 86.1%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-swe",
+    "title": "瑞典 · 有多少人使用互联网？",
+    "summary": "2018 年约为 89.2%，比 2005 年增加4.4 个百分点。",
+    "body": "2018 年约为 89.2%，比 2005 年增加4.4 个百分点。\n\n2005 年为 84.8%，到 2010 年为 90%，2018 年为 89.2%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-internet_users-zaf",
+    "title": "南非 · 有多少人使用互联网？",
+    "summary": "2018 年约为 62.4%，比 2005 年增加54.91 个百分点。",
+    "body": "2018 年约为 62.4%，比 2005 年增加54.91 个百分点。\n\n2005 年为 7.49%，到 2010 年为 24%，2018 年为 62.4%。分母是全部人口。同一个人用多台设备上网，仍然只算一个人。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--internet_users--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-chn",
+    "title": "中国 · 国土中有多少森林？",
+    "summary": "2018 年约为 22.94%，比 2005 年增加2.91 个百分点。",
+    "body": "2018 年约为 22.94%，比 2005 年增加2.91 个百分点。\n\n2005 年为 20.03%，到 2010 年为 21.29%，2018 年为 22.94%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-jpn",
+    "title": "日本 · 国土中有多少森林？",
+    "summary": "2018 年约为 68.41%，比 2005 年增加0.04 个百分点。",
+    "body": "2018 年约为 68.41%，比 2005 年增加0.04 个百分点。\n\n2005 年为 68.37%，到 2010 年为 68.49%，2018 年为 68.41%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-kor",
+    "title": "韩国 · 国土中有多少森林？",
+    "summary": "2018 年约为 64.67%，比 2005 年减少1.74 个百分点。",
+    "body": "2018 年约为 64.67%，比 2005 年减少1.74 个百分点。\n\n2005 年为 66.41%，到 2010 年为 65.71%，2018 年为 64.67%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-ind",
+    "title": "印度 · 国土中有多少森林？",
+    "summary": "2018 年约为 24.09%，比 2005 年增加1.04 个百分点。",
+    "body": "2018 年约为 24.09%，比 2005 年增加1.04 个百分点。\n\n2005 年为 23.05%，到 2010 年为 23.37%，2018 年为 24.09%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-idn",
+    "title": "印度尼西亚 · 国土中有多少森林？",
+    "summary": "2018 年约为 49.72%，比 2005 年减少3.79 个百分点。",
+    "body": "2018 年约为 49.72%，比 2005 年减少3.79 个百分点。\n\n2005 年为 53.51%，到 2010 年为 53.08%，2018 年为 49.72%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-tha",
+    "title": "泰国 · 国土中有多少森林？",
+    "summary": "2018 年约为 39.04%，比 2005 年增加0.8 个百分点。",
+    "body": "2018 年约为 39.04%，比 2005 年增加0.8 个百分点。\n\n2005 年为 38.24%，到 2010 年为 39.29%，2018 年为 39.04%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-vnm",
+    "title": "越南 · 国土中有多少森林？",
+    "summary": "2018 年约为 46.23%，比 2005 年增加6 个百分点。",
+    "body": "2018 年约为 46.23%，比 2005 年增加6 个百分点。\n\n2005 年为 40.23%，到 2010 年为 42.73%，2018 年为 46.23%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-aus",
+    "title": "澳大利亚 · 国土中有多少森林？",
+    "summary": "2018 年约为 17.42%，比 2005 年增加0.41 个百分点。",
+    "body": "2018 年约为 17.42%，比 2005 年增加0.41 个百分点。\n\n2005 年为 17.01%，到 2010 年为 16.86%，2018 年为 17.42%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-nzl",
+    "title": "新西兰 · 国土中有多少森林？",
+    "summary": "2018 年约为 37.43%，比 2005 年增加0.02 个百分点。",
+    "body": "2018 年约为 37.43%，比 2005 年增加0.02 个百分点。\n\n2005 年为 37.41%，到 2010 年为 37.4%，2018 年为 37.43%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-usa",
+    "title": "美国 · 国土中有多少森林？",
+    "summary": "2018 年约为 33.87%，比 2005 年增加0.46 个百分点。",
+    "body": "2018 年约为 33.87%，比 2005 年增加0.46 个百分点。\n\n2005 年为 33.41%，到 2010 年为 33.75%，2018 年为 33.87%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-can",
+    "title": "加拿大 · 国土中有多少森林？",
+    "summary": "2018 年约为 38.7%，比 2005 年减少0.07 个百分点。",
+    "body": "2018 年约为 38.7%，比 2005 年减少0.07 个百分点。\n\n2005 年为 38.77%，到 2010 年为 38.74%，2018 年为 38.7%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-bra",
+    "title": "巴西 · 国土中有多少森林？",
+    "summary": "2018 年约为 59.71%，比 2005 年减少3.86 个百分点。",
+    "body": "2018 年约为 59.71%，比 2005 年减少3.86 个百分点。\n\n2005 年为 63.57%，到 2010 年为 61.21%，2018 年为 59.71%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-mex",
+    "title": "墨西哥 · 国土中有多少森林？",
+    "summary": "2018 年约为 33.92%，比 2005 年减少0.89 个百分点。",
+    "body": "2018 年约为 33.92%，比 2005 年减少0.89 个百分点。\n\n2005 年为 34.81%，到 2010 年为 34.44%，2018 年为 33.92%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-arg",
+    "title": "阿根廷 · 国土中有多少森林？",
+    "summary": "2018 年约为 10.52%，比 2005 年减少1.1 个百分点。",
+    "body": "2018 年约为 10.52%，比 2005 年减少1.1 个百分点。\n\n2005 年为 11.62%，到 2010 年为 11.04%，2018 年为 10.52%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-gbr",
+    "title": "英国 · 国土中有多少森林？",
+    "summary": "2018 年约为 13.12%，比 2005 年增加0.69 个百分点。",
+    "body": "2018 年约为 13.12%，比 2005 年增加0.69 个百分点。\n\n2005 年为 12.43%，到 2010 年为 12.64%，2018 年为 13.12%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-fra",
+    "title": "法国 · 国土中有多少森林？",
+    "summary": "2018 年约为 31.7%，比 2005 年增加2.28 个百分点。",
+    "body": "2018 年约为 31.7%，比 2005 年增加2.28 个百分点。\n\n2005 年为 29.42%，到 2010 年为 30.46%，2018 年为 31.7%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-deu",
+    "title": "德国 · 国土中有多少森林？",
+    "summary": "2018 年约为 32.68%，比 2005 年增加0.05 个百分点。",
+    "body": "2018 年约为 32.68%，比 2005 年增加0.05 个百分点。\n\n2005 年为 32.63%，到 2010 年为 32.73%，2018 年为 32.68%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-esp",
+    "title": "西班牙 · 国土中有多少森林？",
+    "summary": "2018 年约为 37.16%，比 2005 年增加1.46 个百分点。",
+    "body": "2018 年约为 37.16%，比 2005 年增加1.46 个百分点。\n\n2005 年为 35.7%，到 2010 年为 37.09%，2018 年为 37.16%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-swe",
+    "title": "瑞典 · 国土中有多少森林？",
+    "summary": "2018 年约为 68.69%，比 2005 年减少0.34 个百分点。",
+    "body": "2018 年约为 68.69%，比 2005 年减少0.34 个百分点。\n\n2005 年为 69.03%，到 2010 年为 68.92%，2018 年为 68.69%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-forest_coverage_percent-zaf",
+    "title": "南非 · 国土中有多少森林？",
+    "summary": "2018 年约为 14.12%，比 2005 年减少0.39 个百分点。",
+    "body": "2018 年约为 14.12%，比 2005 年减少0.39 个百分点。\n\n2005 年为 14.51%，到 2010 年为 14.36%，2018 年为 14.12%。分母是陆地面积。这一比例描述森林覆盖范围，无法直接说明树龄、林木密度或物种丰富程度。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--forest_coverage_percent--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-chn",
+    "title": "中国 · 城镇人口占多少？",
+    "summary": "2018 年约为 59.15%，比 2005 年增加16.63 个百分点。",
+    "body": "2018 年约为 59.15%，比 2005 年增加16.63 个百分点。\n\n2005 年为 42.52%，到 2010 年为 49.23%，2018 年为 59.15%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-jpn",
+    "title": "日本 · 城镇人口占多少？",
+    "summary": "2018 年约为 91.62%，比 2005 年增加5.64 个百分点。",
+    "body": "2018 年约为 91.62%，比 2005 年增加5.64 个百分点。\n\n2005 年为 85.98%，到 2010 年为 90.81%，2018 年为 91.62%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-kor",
+    "title": "韩国 · 城镇人口占多少？",
+    "summary": "2018 年约为 81.46%，比 2005 年增加0.12 个百分点。",
+    "body": "2018 年约为 81.46%，比 2005 年增加0.12 个百分点。\n\n2005 年为 81.34%，到 2010 年为 81.94%，2018 年为 81.46%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-ind",
+    "title": "印度 · 城镇人口占多少？",
+    "summary": "2018 年约为 34.03%，比 2005 年增加4.8 个百分点。",
+    "body": "2018 年约为 34.03%，比 2005 年增加4.8 个百分点。\n\n2005 年为 29.23%，到 2010 年为 30.93%，2018 年为 34.03%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-idn",
+    "title": "印度尼西亚 · 城镇人口占多少？",
+    "summary": "2018 年约为 55.33%，比 2005 年增加9.39 个百分点。",
+    "body": "2018 年约为 55.33%，比 2005 年增加9.39 个百分点。\n\n2005 年为 45.94%，到 2010 年为 49.91%，2018 年为 55.33%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-tha",
+    "title": "泰国 · 城镇人口占多少？",
+    "summary": "2018 年约为 49.95%，比 2005 年增加12.54 个百分点。",
+    "body": "2018 年约为 49.95%，比 2005 年增加12.54 个百分点。\n\n2005 年为 37.41%，到 2010 年为 43.86%，2018 年为 49.95%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-vnm",
+    "title": "越南 · 城镇人口占多少？",
+    "summary": "2018 年约为 35.92%，比 2005 年增加8.64 个百分点。",
+    "body": "2018 年约为 35.92%，比 2005 年增加8.64 个百分点。\n\n2005 年为 27.28%，到 2010 年为 30.42%，2018 年为 35.92%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-aus",
+    "title": "澳大利亚 · 城镇人口占多少？",
+    "summary": "2018 年约为 86.01%，比 2005 年增加1.43 个百分点。",
+    "body": "2018 年约为 86.01%，比 2005 年增加1.43 个百分点。\n\n2005 年为 84.58%，到 2010 年为 85.18%，2018 年为 86.01%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-nzl",
+    "title": "新西兰 · 城镇人口占多少？",
+    "summary": "2018 年约为 86.54%，比 2005 年增加0.2 个百分点。",
+    "body": "2018 年约为 86.54%，比 2005 年增加0.2 个百分点。\n\n2005 年为 86.34%，到 2010 年为 86.16%，2018 年为 86.54%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-usa",
+    "title": "美国 · 城镇人口占多少？",
+    "summary": "2018 年约为 82.26%，比 2005 年增加2.33 个百分点。",
+    "body": "2018 年约为 82.26%，比 2005 年增加2.33 个百分点。\n\n2005 年为 79.93%，到 2010 年为 80.77%，2018 年为 82.26%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-can",
+    "title": "加拿大 · 城镇人口占多少？",
+    "summary": "2018 年约为 81.41%，比 2005 年增加1.29 个百分点。",
+    "body": "2018 年约为 81.41%，比 2005 年增加1.29 个百分点。\n\n2005 年为 80.12%，到 2010 年为 80.94%，2018 年为 81.41%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-bra",
+    "title": "巴西 · 城镇人口占多少？",
+    "summary": "2018 年约为 86.57%，比 2005 年增加3.74 个百分点。",
+    "body": "2018 年约为 86.57%，比 2005 年增加3.74 个百分点。\n\n2005 年为 82.83%，到 2010 年为 84.33%，2018 年为 86.57%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-mex",
+    "title": "墨西哥 · 城镇人口占多少？",
+    "summary": "2018 年约为 80.16%，比 2005 年增加3.85 个百分点。",
+    "body": "2018 年约为 80.16%，比 2005 年增加3.85 个百分点。\n\n2005 年为 76.31%，到 2010 年为 77.81%，2018 年为 80.16%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-arg",
+    "title": "阿根廷 · 城镇人口占多少？",
+    "summary": "2018 年约为 91.87%，比 2005 年增加1.84 个百分点。",
+    "body": "2018 年约为 91.87%，比 2005 年增加1.84 个百分点。\n\n2005 年为 90.03%，到 2010 年为 90.85%，2018 年为 91.87%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-gbr",
+    "title": "英国 · 城镇人口占多少？",
+    "summary": "2018 年约为 83.4%，比 2005 年增加3.48 个百分点。",
+    "body": "2018 年约为 83.4%，比 2005 年增加3.48 个百分点。\n\n2005 年为 79.92%，到 2010 年为 81.3%，2018 年为 83.4%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-fra",
+    "title": "法国 · 城镇人口占多少？",
+    "summary": "2018 年约为 80.44%，比 2005 年增加3.31 个百分点。",
+    "body": "2018 年约为 80.44%，比 2005 年增加3.31 个百分点。\n\n2005 年为 77.13%，到 2010 年为 78.37%，2018 年为 80.44%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-deu",
+    "title": "德国 · 城镇人口占多少？",
+    "summary": "2018 年约为 77.31%，比 2005 年增加1.33 个百分点。",
+    "body": "2018 年约为 77.31%，比 2005 年增加1.33 个百分点。\n\n2005 年为 75.98%，到 2010 年为 76.97%，2018 年为 77.31%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-esp",
+    "title": "西班牙 · 城镇人口占多少？",
+    "summary": "2018 年约为 80.32%，比 2005 年增加3.06 个百分点。",
+    "body": "2018 年约为 80.32%，比 2005 年增加3.06 个百分点。\n\n2005 年为 77.26%，到 2010 年为 78.44%，2018 年为 80.32%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-swe",
+    "title": "瑞典 · 城镇人口占多少？",
+    "summary": "2018 年约为 87.43%，比 2005 年增加3.11 个百分点。",
+    "body": "2018 年约为 87.43%，比 2005 年增加3.11 个百分点。\n\n2005 年为 84.32%，到 2010 年为 85.06%，2018 年为 87.43%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-urban_population_percent_of_total-zaf",
+    "title": "南非 · 城镇人口占多少？",
+    "summary": "2018 年约为 66.36%，比 2005 年增加6.82 个百分点。",
+    "body": "2018 年约为 66.36%，比 2005 年增加6.82 个百分点。\n\n2005 年为 59.54%，到 2010 年为 62.22%，2018 年为 66.36%。城镇划分采用各国统计口径。城乡边界的重新划定，也会影响这一比例。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--urban_population_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-chn",
+    "title": "中国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 55.54%，比 2005 年减少0.47 个百分点。",
+    "body": "2018 年约为 55.54%，比 2005 年减少0.47 个百分点。\n\n2005 年为 56.01%，到 2010 年为 56.18%，2018 年为 55.54%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-jpn",
+    "title": "日本 · 农业用地占多大比例？",
+    "summary": "2018 年约为 13.02%，比 2005 年减少0.92 个百分点。",
+    "body": "2018 年约为 13.02%，比 2005 年减少0.92 个百分点。\n\n2005 年为 13.94%，到 2010 年为 13.59%，2018 年为 13.02%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-kor",
+    "title": "韩国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 16.94%，比 2005 年减少2.48 个百分点。",
+    "body": "2018 年约为 16.94%，比 2005 年减少2.48 个百分点。\n\n2005 年为 19.42%，到 2010 年为 18.24%，2018 年为 16.94%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-ind",
+    "title": "印度 · 农业用地占多大比例？",
+    "summary": "2018 年约为 60.24%，比 2005 年减少0.34 个百分点。",
+    "body": "2018 年约为 60.24%，比 2005 年减少0.34 个百分点。\n\n2005 年为 60.58%，到 2010 年为 60.4%，2018 年为 60.24%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-idn",
+    "title": "印度尼西亚 · 农业用地占多大比例？",
+    "summary": "2018 年约为 29.61%，比 2005 年增加4.66 个百分点。",
+    "body": "2018 年约为 29.61%，比 2005 年增加4.66 个百分点。\n\n2005 年为 24.95%，到 2010 年为 26.6%，2018 年为 29.61%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-tha",
+    "title": "泰国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 44.72%，比 2005 年增加0.95 个百分点。",
+    "body": "2018 年约为 44.72%，比 2005 年增加0.95 个百分点。\n\n2005 年为 43.77%，到 2010 年为 44.67%，2018 年为 44.72%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-vnm",
+    "title": "越南 · 农业用地占多大比例？",
+    "summary": "2018 年约为 38.73%，比 2005 年增加6.59 个百分点。",
+    "body": "2018 年约为 38.73%，比 2005 年增加6.59 个百分点。\n\n2005 年为 32.14%，到 2010 年为 34.35%，2018 年为 38.73%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-aus",
+    "title": "澳大利亚 · 农业用地占多大比例？",
+    "summary": "2018 年约为 46.66%，比 2005 年减少6.74 个百分点。",
+    "body": "2018 年约为 46.66%，比 2005 年减少6.74 个百分点。\n\n2005 年为 53.4%，到 2010 年为 48.99%，2018 年为 46.66%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-nzl",
+    "title": "新西兰 · 农业用地占多大比例？",
+    "summary": "2018 年约为 39.87%，比 2005 年减少4.61 个百分点。",
+    "body": "2018 年约为 39.87%，比 2005 年减少4.61 个百分点。\n\n2005 年为 44.48%，到 2010 年为 43.33%，2018 年为 39.87%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-usa",
+    "title": "美国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 45.58%，比 2005 年增加0.5 个百分点。",
+    "body": "2018 年约为 45.58%，比 2005 年增加0.5 个百分点。\n\n2005 年为 45.08%，到 2010 年为 45.13%，2018 年为 45.58%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-can",
+    "title": "加拿大 · 农业用地占多大比例？",
+    "summary": "2018 年约为 6.46%，比 2005 年减少0.42 个百分点。",
+    "body": "2018 年约为 6.46%，比 2005 年减少0.42 个百分点。\n\n2005 年为 6.88%，到 2010 年为 6.5%，2018 年为 6.46%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-bra",
+    "title": "巴西 · 农业用地占多大比例？",
+    "summary": "2018 年约为 28.01%，比 2005 年增加0.63 个百分点。",
+    "body": "2018 年约为 28.01%，比 2005 年增加0.63 个百分点。\n\n2005 年为 27.38%，到 2010 年为 27.74%，2018 年为 28.01%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-mex",
+    "title": "墨西哥 · 农业用地占多大比例？",
+    "summary": "2018 年约为 49.65%，比 2005 年减少5.17 个百分点。",
+    "body": "2018 年约为 49.65%，比 2005 年减少5.17 个百分点。\n\n2005 年为 54.82%，到 2010 年为 52.37%，2018 年为 49.65%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-arg",
+    "title": "阿根廷 · 农业用地占多大比例？",
+    "summary": "2018 年约为 42.36%，比 2005 年减少5.11 个百分点。",
+    "body": "2018 年约为 42.36%，比 2005 年减少5.11 个百分点。\n\n2005 年为 47.47%，到 2010 年为 46.14%，2018 年为 42.36%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-gbr",
+    "title": "英国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 71.72%，比 2005 年增加1.63 个百分点。",
+    "body": "2018 年约为 71.72%，比 2005 年增加1.63 个百分点。\n\n2005 年为 70.09%，到 2010 年为 71.19%，2018 年为 71.72%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-fra",
+    "title": "法国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 52.34%，比 2005 年减少1.34 个百分点。",
+    "body": "2018 年约为 52.34%，比 2005 年减少1.34 个百分点。\n\n2005 年为 53.68%，到 2010 年为 52.83%，2018 年为 52.34%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-deu",
+    "title": "德国 · 农业用地占多大比例？",
+    "summary": "2018 年约为 47.64%，比 2005 年减少1.19 个百分点。",
+    "body": "2018 年约为 47.64%，比 2005 年减少1.19 个百分点。\n\n2005 年为 48.83%，到 2010 年为 47.91%，2018 年为 47.64%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-esp",
+    "title": "西班牙 · 农业用地占多大比例？",
+    "summary": "2018 年约为 52.41%，比 2005 年减少6.02 个百分点。",
+    "body": "2018 年约为 52.41%，比 2005 年减少6.02 个百分点。\n\n2005 年为 58.43%，到 2010 年为 55.09%，2018 年为 52.41%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-swe",
+    "title": "瑞典 · 农业用地占多大比例？",
+    "summary": "2018 年约为 7.37%，比 2005 年减少0.49 个百分点。",
+    "body": "2018 年约为 7.37%，比 2005 年减少0.49 个百分点。\n\n2005 年为 7.86%，到 2010 年为 7.55%，2018 年为 7.37%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agricultural_land_percent_of_land_area-zaf",
+    "title": "南非 · 农业用地占多大比例？",
+    "summary": "2018 年约为 79.42%，比 2005 年减少0.94 个百分点。",
+    "body": "2018 年约为 79.42%，比 2005 年减少0.94 个百分点。\n\n2005 年为 80.36%，到 2010 年为 79.87%，2018 年为 79.42%。这里的农业用地包括可耕地、长期作物用地和永久牧场。放牧使用的土地也计入其中。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agricultural_land_percent_of_land_area--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-chn",
+    "title": "中国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 147.81 人，比 2005 年增加11.35 人。",
+    "body": "2018 年约为 147.81 人，比 2005 年增加11.35 人。\n\n2005 年为 136.46 人，到 2010 年为 140.79 人，2018 年为 147.81 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-jpn",
+    "title": "日本 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 336.8 人，比 2005 年减少2.65 人。",
+    "body": "2018 年约为 336.8 人，比 2005 年减少2.65 人。\n\n2005 年为 339.45 人，到 2010 年为 340.17 人，2018 年为 336.8 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-kor",
+    "title": "韩国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 521.93 人，比 2005 年增加38.3 人。",
+    "body": "2018 年约为 521.93 人，比 2005 年增加38.3 人。\n\n2005 年为 483.63 人，到 2010 年为 492.9 人，2018 年为 521.93 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-ind",
+    "title": "印度 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 462.35 人，比 2005 年增加73.99 人。",
+    "body": "2018 年约为 462.35 人，比 2005 年增加73.99 人。\n\n2005 年为 388.36 人，到 2010 年为 418.23 人，2018 年为 462.35 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-idn",
+    "title": "印度尼西亚 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 141.27 人，比 2005 年增加20.45 人。",
+    "body": "2018 年约为 141.27 人，比 2005 年增加20.45 人。\n\n2005 年为 120.82 人，到 2010 年为 128.89 人，2018 年为 141.27 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-tha",
+    "title": "泰国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 139.71 人，比 2005 年增加10.49 人。",
+    "body": "2018 年约为 139.71 人，比 2005 年增加10.49 人。\n\n2005 年为 129.22 人，到 2010 年为 134.24 人，2018 年为 139.71 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-vnm",
+    "title": "越南 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 307.07 人，比 2005 年增加48.34 人。",
+    "body": "2018 年约为 307.07 人，比 2005 年增加48.34 人。\n\n2005 年为 258.73 人，到 2010 年为 279.05 人，2018 年为 307.07 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-aus",
+    "title": "澳大利亚 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 3.27 人，比 2005 年增加0.63 人。",
+    "body": "2018 年约为 3.27 人，比 2005 年增加0.63 人。\n\n2005 年为 2.64 人，到 2010 年为 2.88 人，2018 年为 3.27 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-nzl",
+    "title": "新西兰 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 18.5 人，比 2005 年增加2.89 人。",
+    "body": "2018 年约为 18.5 人，比 2005 年增加2.89 人。\n\n2005 年为 15.61 人，到 2010 年为 16.41 人，2018 年为 18.5 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-usa",
+    "title": "美国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 36.63 人，比 2005 年增加4.3 人。",
+    "body": "2018 年约为 36.63 人，比 2005 年增加4.3 人。\n\n2005 年为 32.33 人，到 2010 年为 34.01 人，2018 年为 36.63 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-can",
+    "title": "加拿大 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 4.1 人，比 2005 年增加0.53 人。",
+    "body": "2018 年约为 4.1 人，比 2005 年增加0.53 人。\n\n2005 年为 3.57 人，到 2010 年为 3.76 人，2018 年为 4.1 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-bra",
+    "title": "巴西 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 24.66 人，比 2005 年增加2.56 人。",
+    "body": "2018 年约为 24.66 人，比 2005 年增加2.56 人。\n\n2005 年为 22.1 人，到 2010 年为 23.18 人，2018 年为 24.66 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-mex",
+    "title": "墨西哥 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 63.58 人，比 2005 年增加9.57 人。",
+    "body": "2018 年约为 63.58 人，比 2005 年增加9.57 人。\n\n2005 年为 54.01 人，到 2010 年为 57.99 人，2018 年为 63.58 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-arg",
+    "title": "阿根廷 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 15.99 人，比 2005 年增加1.94 人。",
+    "body": "2018 年约为 15.99 人，比 2005 年增加1.94 人。\n\n2005 年为 14.05 人，到 2010 年为 14.79 人，2018 年为 15.99 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-gbr",
+    "title": "英国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 275 人，比 2005 年增加25.37 人。",
+    "body": "2018 年约为 275 人，比 2005 年增加25.37 人。\n\n2005 年为 249.63 人，到 2010 年为 259.56 人，2018 年为 275 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-fra",
+    "title": "法国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 118.83 人，比 2005 年增加7.06 人。",
+    "body": "2018 年约为 118.83 人，比 2005 年增加7.06 人。\n\n2005 年为 111.77 人，到 2010 年为 115.02 人，2018 年为 118.83 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-deu",
+    "title": "德国 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 239.18 人，比 2005 年增加3.79 人。",
+    "body": "2018 年约为 239.18 人，比 2005 年增加3.79 人。\n\n2005 年为 235.39 人，到 2010 年为 231.9 人，2018 年为 239.18 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-esp",
+    "title": "西班牙 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 93.74 人，比 2005 年增加6.23 人。",
+    "body": "2018 年约为 93.74 人，比 2005 年增加6.23 人。\n\n2005 年为 87.51 人，到 2010 年为 93.24 人，2018 年为 93.74 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-swe",
+    "title": "瑞典 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 24.98 人，比 2005 年增加2.81 人。",
+    "body": "2018 年约为 24.98 人，比 2005 年增加2.81 人。\n\n2005 年为 22.17 人，到 2010 年为 23.02 人，2018 年为 24.98 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_density_per_square_km-zaf",
+    "title": "南非 · 每平方公里平均住多少人？",
+    "summary": "2018 年约为 48.01 人，比 2005 年增加7.47 人。",
+    "body": "2018 年约为 48.01 人，比 2005 年增加7.47 人。\n\n2005 年为 40.54 人，到 2010 年为 42.88 人，2018 年为 48.01 人。把人口平均分摊到陆地面积上，就得到人口密度。城市中心和山区可能与这个平均值相差很远。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_density_per_square_km--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-chn",
+    "title": "中国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 4,842.21 千瓦时，比 2005 年增加3,059.9 千瓦时。",
+    "body": "2018 年约为 4,842.21 千瓦时，比 2005 年增加3,059.9 千瓦时。\n\n2005 年为 1,782.31 千瓦时，到 2010 年为 2,943.59 千瓦时，2018 年为 4,842.21 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-jpn",
+    "title": "日本 · 人均年用电量是多少？",
+    "summary": "2018 年约为 8,057.89 千瓦时，比 2005 年减少243.13 千瓦时。",
+    "body": "2018 年约为 8,057.89 千瓦时，比 2005 年减少243.13 千瓦时。\n\n2005 年为 8,301.02 千瓦时，到 2010 年为 8,774.3 千瓦时，2018 年为 8,057.89 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-kor",
+    "title": "韩国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 11,072.9 千瓦时，比 2005 年增加3,360.55 千瓦时。",
+    "body": "2018 年约为 11,072.9 千瓦时，比 2005 年增加3,360.55 千瓦时。\n\n2005 年为 7,712.33 千瓦时，到 2010 年为 9,223.09 千瓦时，2018 年为 11,072.9 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-ind",
+    "title": "印度 · 人均年用电量是多少？",
+    "summary": "2018 年约为 970.83 千瓦时，比 2005 年增加511.95 千瓦时。",
+    "body": "2018 年约为 970.83 千瓦时，比 2005 年增加511.95 千瓦时。\n\n2005 年为 458.88 千瓦时，到 2010 年为 629.9 千瓦时，2018 年为 970.83 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-idn",
+    "title": "印度尼西亚 · 人均年用电量是多少？",
+    "summary": "2018 年约为 972.03 千瓦时，比 2005 年增加481.32 千瓦时。",
+    "body": "2018 年约为 972.03 千瓦时，比 2005 年增加481.32 千瓦时。\n\n2005 年为 490.71 千瓦时，到 2010 年为 624.44 千瓦时，2018 年为 972.03 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-tha",
+    "title": "泰国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 2,731.45 千瓦时，比 2005 年增加834.09 千瓦时。",
+    "body": "2018 年约为 2,731.45 千瓦时，比 2005 年增加834.09 千瓦时。\n\n2005 年为 1,897.36 千瓦时，到 2010 年为 2,260.34 千瓦时，2018 年为 2,731.45 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-vnm",
+    "title": "越南 · 人均年用电量是多少？",
+    "summary": "2018 年约为 2,115.35 千瓦时，比 2005 年增加1,526.1 千瓦时。",
+    "body": "2018 年约为 2,115.35 千瓦时，比 2005 年增加1,526.1 千瓦时。\n\n2005 年为 589.25 千瓦时，到 2010 年为 1,028.42 千瓦时，2018 年为 2,115.35 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-aus",
+    "title": "澳大利亚 · 人均年用电量是多少？",
+    "summary": "2018 年约为 9,999.9 千瓦时，比 2005 年减少571.53 千瓦时。",
+    "body": "2018 年约为 9,999.9 千瓦时，比 2005 年减少571.53 千瓦时。\n\n2005 年为 10,571.4 千瓦时，到 2010 年为 10,810.7 千瓦时，2018 年为 9,999.9 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-nzl",
+    "title": "新西兰 · 人均年用电量是多少？",
+    "summary": "2018 年约为 8,519.77 千瓦时，比 2005 年减少1,156.56 千瓦时。",
+    "body": "2018 年约为 8,519.77 千瓦时，比 2005 年减少1,156.56 千瓦时。\n\n2005 年为 9,676.33 千瓦时，到 2010 年为 9,629.94 千瓦时，2018 年为 8,519.77 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-usa",
+    "title": "美国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 13,054.4 千瓦时，比 2005 年减少650.18 千瓦时。",
+    "body": "2018 年约为 13,054.4 千瓦时，比 2005 年减少650.18 千瓦时。\n\n2005 年为 13,704.6 千瓦时，到 2010 年为 13,392.7 千瓦时，2018 年为 13,054.4 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-can",
+    "title": "加拿大 · 人均年用电量是多少？",
+    "summary": "2018 年约为 15,556.3 千瓦时，比 2005 年减少2,293.09 千瓦时。",
+    "body": "2018 年约为 15,556.3 千瓦时，比 2005 年减少2,293.09 千瓦时。\n\n2005 年为 17,849.4 千瓦时，到 2010 年为 16,223.5 千瓦时，2018 年为 15,556.3 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-bra",
+    "title": "巴西 · 人均年用电量是多少？",
+    "summary": "2018 年约为 2,640.42 千瓦时，比 2005 年增加608.91 千瓦时。",
+    "body": "2018 年约为 2,640.42 千瓦时，比 2005 年增加608.91 千瓦时。\n\n2005 年为 2,031.51 千瓦时，到 2010 年为 2,398.61 千瓦时，2018 年为 2,640.42 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-mex",
+    "title": "墨西哥 · 人均年用电量是多少？",
+    "summary": "2018 年约为 2,542.79 千瓦时，比 2005 年增加542.27 千瓦时。",
+    "body": "2018 年约为 2,542.79 千瓦时，比 2005 年增加542.27 千瓦时。\n\n2005 年为 2,000.52 千瓦时，到 2010 年为 2,027.16 千瓦时，2018 年为 2,542.79 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-arg",
+    "title": "阿根廷 · 人均年用电量是多少？",
+    "summary": "2018 年约为 2,971.34 千瓦时，比 2005 年增加601.79 千瓦时。",
+    "body": "2018 年约为 2,971.34 千瓦时，比 2005 年增加601.79 千瓦时。\n\n2005 年为 2,369.55 千瓦时，到 2010 年为 2,777.73 千瓦时，2018 年为 2,971.34 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-gbr",
+    "title": "英国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 4,901.87 千瓦时，比 2005 年减少1,369.13 千瓦时。",
+    "body": "2018 年约为 4,901.87 千瓦时，比 2005 年减少1,369.13 千瓦时。\n\n2005 年为 6,271 千瓦时，到 2010 年为 5,712.74 千瓦时，2018 年为 4,901.87 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-fra",
+    "title": "法国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 7,148.75 千瓦时，比 2005 年减少503.92 千瓦时。",
+    "body": "2018 年约为 7,148.75 千瓦时，比 2005 年减少503.92 千瓦时。\n\n2005 年为 7,652.67 千瓦时，到 2010 年为 7,737.8 千瓦时，2018 年为 7,148.75 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-deu",
+    "title": "德国 · 人均年用电量是多少？",
+    "summary": "2018 年约为 6,815.82 千瓦时，比 2005 年减少328.89 千瓦时。",
+    "body": "2018 年约为 6,815.82 千瓦时，比 2005 年减少328.89 千瓦时。\n\n2005 年为 7,144.71 千瓦时，到 2010 年为 7,266 千瓦时，2018 年为 6,815.82 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-esp",
+    "title": "西班牙 · 人均年用电量是多少？",
+    "summary": "2018 年约为 5,556.79 千瓦时，比 2005 年减少554.57 千瓦时。",
+    "body": "2018 年约为 5,556.79 千瓦时，比 2005 年减少554.57 千瓦时。\n\n2005 年为 6,111.36 千瓦时，到 2010 年为 5,706.56 千瓦时，2018 年为 5,556.79 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-swe",
+    "title": "瑞典 · 人均年用电量是多少？",
+    "summary": "2018 年约为 13,330.4 千瓦时，比 2005 年减少2,100.53 千瓦时。",
+    "body": "2018 年约为 13,330.4 千瓦时，比 2005 年减少2,100.53 千瓦时。\n\n2005 年为 15,431 千瓦时，到 2010 年为 14,935.3 千瓦时，2018 年为 13,330.4 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-electricity_use_per_person-zaf",
+    "title": "南非 · 人均年用电量是多少？",
+    "summary": "2018 年约为 3,906.32 千瓦时，比 2005 年减少579.82 千瓦时。",
+    "body": "2018 年约为 3,906.32 千瓦时，比 2005 年减少579.82 千瓦时。\n\n2005 年为 4,486.14 千瓦时，到 2010 年为 4,444.78 千瓦时，2018 年为 3,906.32 千瓦时。统计涵盖工商业等部门的用电。把全年总用电量分摊到每个人，数值通常和家庭电费单上的读数有明显差距。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--electricity_use_per_person--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-chn",
+    "title": "中国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 116.23 个，比 2005 年增加86.2 个。",
+    "body": "2018 年约为 116.23 个，比 2005 年增加86.2 个。\n\n2005 年为 30.03 个，到 2010 年为 63.56 个，2018 年为 116.23 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-jpn",
+    "title": "日本 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 141.73 个，比 2005 年增加66.3 个。",
+    "body": "2018 年约为 141.73 个，比 2005 年增加66.3 个。\n\n2005 年为 75.43 个，到 2010 年为 96.18 个，2018 年为 141.73 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-kor",
+    "title": "韩国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 128.5 个，比 2005 年增加48.37 个。",
+    "body": "2018 年约为 128.5 个，比 2005 年增加48.37 个。\n\n2005 年为 80.13 个，到 2010 年为 104.1 个，2018 年为 128.5 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-ind",
+    "title": "印度 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 85.55 个，比 2005 年增加77.74 个。",
+    "body": "2018 年约为 85.55 个，比 2005 年增加77.74 个。\n\n2005 年为 7.81 个，到 2010 年为 60.49 个，2018 年为 85.55 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-idn",
+    "title": "印度尼西亚 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 118.33 个，比 2005 年增加98.01 个。",
+    "body": "2018 年约为 118.33 个，比 2005 年增加98.01 个。\n\n2005 年为 20.32 个，到 2010 年为 85.78 个，2018 年为 118.33 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-tha",
+    "title": "泰国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 175.27 个，比 2005 年增加129.13 个。",
+    "body": "2018 年约为 175.27 个，比 2005 年增加129.13 个。\n\n2005 年为 46.14 个，到 2010 年为 104.59 个，2018 年为 175.27 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-vnm",
+    "title": "越南 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 146.14 个，比 2005 年增加134.31 个。",
+    "body": "2018 年约为 146.14 个，比 2005 年增加134.31 个。\n\n2005 年为 11.83 个，到 2010 年为 127.57 个，2018 年为 146.14 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-aus",
+    "title": "澳大利亚 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 110.03 个，比 2005 年增加19.27 个。",
+    "body": "2018 年约为 110.03 个，比 2005 年增加19.27 个。\n\n2005 年为 90.76 个，到 2010 年为 101.62 个，2018 年为 110.03 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-nzl",
+    "title": "新西兰 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 128.94 个，比 2005 年增加43.57 个。",
+    "body": "2018 年约为 128.94 个，比 2005 年增加43.57 个。\n\n2005 年为 85.37 个，到 2010 年为 108.33 个，2018 年为 128.94 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-usa",
+    "title": "美国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 103.94 个，比 2005 年增加35.06 个。",
+    "body": "2018 年约为 103.94 个，比 2005 年增加35.06 个。\n\n2005 年为 68.88 个，到 2010 年为 91.66 个，2018 年为 103.94 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-can",
+    "title": "加拿大 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 89.05 个，比 2005 年增加36.59 个。",
+    "body": "2018 年约为 89.05 个，比 2005 年增加36.59 个。\n\n2005 年为 52.46 个，到 2010 年为 75.52 个，2018 年为 89.05 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-bra",
+    "title": "巴西 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 101.6 个，比 2005 年增加54.92 个。",
+    "body": "2018 年约为 101.6 个，比 2005 年增加54.92 个。\n\n2005 年为 46.68 个，到 2010 年为 101.67 个，2018 年为 101.6 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-mex",
+    "title": "墨西哥 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 96.46 个，比 2005 年增加51.92 个。",
+    "body": "2018 年约为 96.46 个，比 2005 年增加51.92 个。\n\n2005 年为 44.54 个，到 2010 年为 80.43 个，2018 年为 96.46 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-arg",
+    "title": "阿根廷 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 131.22 个，比 2005 年增加74.72 个。",
+    "body": "2018 年约为 131.22 个，比 2005 年增加74.72 个。\n\n2005 年为 56.5 个，到 2010 年为 138.25 个，2018 年为 131.22 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-gbr",
+    "title": "英国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 118.18 个，比 2005 年增加10.13 个。",
+    "body": "2018 年约为 118.18 个，比 2005 年增加10.13 个。\n\n2005 年为 108.05 个，到 2010 年为 121.78 个，2018 年为 118.18 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-fra",
+    "title": "法国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 107.48 个，比 2005 年增加29.45 个。",
+    "body": "2018 年约为 107.48 个，比 2005 年增加29.45 个。\n\n2005 年为 78.03 个，到 2010 年为 91.12 个，2018 年为 107.48 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-deu",
+    "title": "德国 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 128.95 个，比 2005 年增加32.33 个。",
+    "body": "2018 年约为 128.95 个，比 2005 年增加32.33 个。\n\n2005 年为 96.62 个，到 2010 年为 109.36 个，2018 年为 128.95 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-esp",
+    "title": "西班牙 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 115.01 个，比 2005 年增加17.89 个。",
+    "body": "2018 年约为 115.01 个，比 2005 年增加17.89 个。\n\n2005 年为 97.12 个，到 2010 年为 109.71 个，2018 年为 115.01 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-swe",
+    "title": "瑞典 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 124.09 个，比 2005 年增加23.27 个。",
+    "body": "2018 年约为 124.09 个，比 2005 年增加23.27 个。\n\n2005 年为 100.82 个，到 2010 年为 117.21 个，2018 年为 124.09 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-cell_phones_per_100_people-zaf",
+    "title": "南非 · 每百人有多少个移动电话订阅？",
+    "summary": "2018 年约为 157.69 个，比 2005 年增加89.07 个。",
+    "body": "2018 年约为 157.69 个，比 2005 年增加89.07 个。\n\n2005 年为 68.62 个，到 2010 年为 96.23 个，2018 年为 157.69 个。一个人可以同时使用多张电话卡。因此每百人的订阅数可以超过一百。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--cell_phones_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-chn",
+    "title": "中国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 28.71 个，比 2005 年增加25.86 个。",
+    "body": "2018 年约为 28.71 个，比 2005 年增加25.86 个。\n\n2005 年为 2.85 个，到 2010 年为 9.35 个，2018 年为 28.71 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-jpn",
+    "title": "日本 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 32.7 个，比 2005 年增加14.48 个。",
+    "body": "2018 年约为 32.7 个，比 2005 年增加14.48 个。\n\n2005 年为 18.22 个，到 2010 年为 26.6 个，2018 年为 32.7 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-kor",
+    "title": "韩国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 41.22 个，比 2005 年增加15.74 个。",
+    "body": "2018 年约为 41.22 个，比 2005 年增加15.74 个。\n\n2005 年为 25.48 个，到 2010 年为 35.26 个，2018 年为 41.22 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-ind",
+    "title": "印度 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 1.32 个，比 2005 年增加1.2 个。",
+    "body": "2018 年约为 1.32 个，比 2005 年增加1.2 个。\n\n2005 年为 0.12 个，到 2010 年为 0.88 个，2018 年为 1.32 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-idn",
+    "title": "印度尼西亚 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 3.29 个，比 2005 年增加3.24 个。",
+    "body": "2018 年约为 3.29 个，比 2005 年增加3.24 个。\n\n2005 年为 0.05 个，到 2010 年为 0.93 个，2018 年为 3.29 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-tha",
+    "title": "泰国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 12.87 个，比 2005 年增加12.03 个。",
+    "body": "2018 年约为 12.87 个，比 2005 年增加12.03 个。\n\n2005 年为 0.84 个，到 2010 年为 4.74 个，2018 年为 12.87 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-vnm",
+    "title": "越南 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 13.5 个，比 2005 年增加13.24 个。",
+    "body": "2018 年约为 13.5 个，比 2005 年增加13.24 个。\n\n2005 年为 0.26 个，到 2010 年为 4.2 个，2018 年为 13.5 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-aus",
+    "title": "澳大利亚 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 33.55 个，比 2005 年增加23.62 个。",
+    "body": "2018 年约为 33.55 个，比 2005 年增加23.62 个。\n\n2005 年为 9.93 个，到 2010 年为 24.89 个，2018 年为 33.55 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-nzl",
+    "title": "新西兰 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 33.62 个，比 2005 年增加25.86 个。",
+    "body": "2018 年约为 33.62 个，比 2005 年增加25.86 个。\n\n2005 年为 7.76 个，到 2010 年为 25.12 个，2018 年为 33.62 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-usa",
+    "title": "美国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 33.06 个，比 2005 年增加15.76 个。",
+    "body": "2018 年约为 33.06 个，比 2005 年增加15.76 个。\n\n2005 年为 17.3 个，到 2010 年为 27.17 个，2018 年为 33.06 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-can",
+    "title": "加拿大 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 38.73 个，比 2005 年增加17.14 个。",
+    "body": "2018 年约为 38.73 个，比 2005 年增加17.14 个。\n\n2005 年为 21.59 个，到 2010 年为 31.63 个，2018 年为 38.73 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-bra",
+    "title": "巴西 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 15.15 个，比 2005 年增加13.4 个。",
+    "body": "2018 年约为 15.15 个，比 2005 年增加13.4 个。\n\n2005 年为 1.75 个，到 2010 年为 7.28 个，2018 年为 15.15 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-mex",
+    "title": "墨西哥 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 14.74 个，比 2005 年增加12.92 个。",
+    "body": "2018 年约为 14.74 个，比 2005 年增加12.92 个。\n\n2005 年为 1.82 个，到 2010 年为 9.31 个，2018 年为 14.74 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-arg",
+    "title": "阿根廷 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 18.98 个，比 2005 年增加16.62 个。",
+    "body": "2018 年约为 18.98 个，比 2005 年增加16.62 个。\n\n2005 年为 2.36 个，到 2010 年为 9.76 个，2018 年为 18.98 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-gbr",
+    "title": "英国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 39.83 个，比 2005 年增加23.49 个。",
+    "body": "2018 年约为 39.83 个，比 2005 年增加23.49 个。\n\n2005 年为 16.34 个，到 2010 年为 30.4 个，2018 年为 39.83 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-fra",
+    "title": "法国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 44.41 个，比 2005 年增加29.04 个。",
+    "body": "2018 年约为 44.41 个，比 2005 年增加29.04 个。\n\n2005 年为 15.37 个，到 2010 年为 33.65 个，2018 年为 44.41 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-deu",
+    "title": "德国 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 40.97 个，比 2005 年增加27.82 个。",
+    "body": "2018 年约为 40.97 个，比 2005 年增加27.82 个。\n\n2005 年为 13.15 个，到 2010 年为 32.37 个，2018 年为 40.97 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-esp",
+    "title": "西班牙 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 32.23 个，比 2005 年增加20.78 个。",
+    "body": "2018 年约为 32.23 个，比 2005 年增加20.78 个。\n\n2005 年为 11.45 个，到 2010 年为 22.74 个，2018 年为 32.23 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-swe",
+    "title": "瑞典 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 38.74 个，比 2005 年增加10.81 个。",
+    "body": "2018 年约为 38.74 个，比 2005 年增加10.81 个。\n\n2005 年为 27.93 个，到 2010 年为 31.98 个，2018 年为 38.74 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-broadband_subscribers_per_100_people-zaf",
+    "title": "南非 · 每百人有多少个固定宽带订阅？",
+    "summary": "2018 年约为 1.89 个，比 2005 年增加1.56 个。",
+    "body": "2018 年约为 1.89 个，比 2005 年增加1.56 个。\n\n2005 年为 0.33 个，到 2010 年为 1.42 个，2018 年为 1.89 个。一户家庭可以共用一个固定宽带连接。订阅数和实际使用网络的人数采用不同的计量单位。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--broadband_subscribers_per_100_people--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-chn",
+    "title": "中国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 26.07%，比 2005 年减少18.73 个百分点。",
+    "body": "2018 年约为 26.07%，比 2005 年减少18.73 个百分点。\n\n2005 年为 44.8%，到 2010 年为 36.7%，2018 年为 26.07%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-jpn",
+    "title": "日本 · 农业就业占比是多少？",
+    "summary": "2018 年约为 3.49%，比 2005 年减少0.97 个百分点。",
+    "body": "2018 年约为 3.49%，比 2005 年减少0.97 个百分点。\n\n2005 年为 4.46%，到 2010 年为 4.07%，2018 年为 3.49%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-kor",
+    "title": "韩国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 5%，比 2005 年减少2.96 个百分点。",
+    "body": "2018 年约为 5%，比 2005 年减少2.96 个百分点。\n\n2005 年为 7.96%，到 2010 年为 6.6%，2018 年为 5%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-ind",
+    "title": "印度 · 农业就业占比是多少？",
+    "summary": "2018 年约为 43.33%，比 2005 年减少12.67 个百分点。",
+    "body": "2018 年约为 43.33%，比 2005 年减少12.67 个百分点。\n\n2005 年为 56%，到 2010 年为 51.53%，2018 年为 43.33%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-idn",
+    "title": "印度尼西亚 · 农业就业占比是多少？",
+    "summary": "2018 年约为 29.63%，比 2005 年减少14.36 个百分点。",
+    "body": "2018 年约为 29.63%，比 2005 年减少14.36 个百分点。\n\n2005 年为 43.99%，到 2010 年为 39.13%，2018 年为 29.63%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-tha",
+    "title": "泰国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 32.14%，比 2005 年减少6.54 个百分点。",
+    "body": "2018 年约为 32.14%，比 2005 年减少6.54 个百分点。\n\n2005 年为 38.68%，到 2010 年为 38.24%，2018 年为 32.14%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-vnm",
+    "title": "越南 · 农业就业占比是多少？",
+    "summary": "2018 年约为 38.7%，比 2005 年减少16.13 个百分点。",
+    "body": "2018 年约为 38.7%，比 2005 年减少16.13 个百分点。\n\n2005 年为 54.83%，到 2010 年为 48.71%，2018 年为 38.7%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-aus",
+    "title": "澳大利亚 · 农业就业占比是多少？",
+    "summary": "2018 年约为 2.62%，比 2005 年减少0.96 个百分点。",
+    "body": "2018 年约为 2.62%，比 2005 年减少0.96 个百分点。\n\n2005 年为 3.58%，到 2010 年为 3.23%，2018 年为 2.62%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-nzl",
+    "title": "新西兰 · 农业就业占比是多少？",
+    "summary": "2018 年约为 5.91%，比 2005 年减少1 个百分点。",
+    "body": "2018 年约为 5.91%，比 2005 年减少1 个百分点。\n\n2005 年为 6.91%，到 2010 年为 6.74%，2018 年为 5.91%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-usa",
+    "title": "美国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 1.37%，比 2005 年减少0.04 个百分点。",
+    "body": "2018 年约为 1.37%，比 2005 年减少0.04 个百分点。\n\n2005 年为 1.41%，到 2010 年为 1.42%，2018 年为 1.37%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-can",
+    "title": "加拿大 · 农业就业占比是多少？",
+    "summary": "2018 年约为 1.49%，比 2005 年减少0.63 个百分点。",
+    "body": "2018 年约为 1.49%，比 2005 年减少0.63 个百分点。\n\n2005 年为 2.12%，到 2010 年为 1.81%，2018 年为 1.49%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-bra",
+    "title": "巴西 · 农业就业占比是多少？",
+    "summary": "2018 年约为 9.26%，比 2005 年减少7.36 个百分点。",
+    "body": "2018 年约为 9.26%，比 2005 年减少7.36 个百分点。\n\n2005 年为 16.62%，到 2010 年为 12.66%，2018 年为 9.26%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-mex",
+    "title": "墨西哥 · 农业就业占比是多少？",
+    "summary": "2018 年约为 12.81%，比 2005 年减少2.07 个百分点。",
+    "body": "2018 年约为 12.81%，比 2005 年减少2.07 个百分点。\n\n2005 年为 14.88%，到 2010 年为 13.92%，2018 年为 12.81%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-arg",
+    "title": "阿根廷 · 农业就业占比是多少？",
+    "summary": "2018 年约为 0.1%，比 2005 年减少1.18 个百分点。",
+    "body": "2018 年约为 0.1%，比 2005 年减少1.18 个百分点。\n\n2005 年为 1.28%，到 2010 年为 1.27%，2018 年为 0.1%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-gbr",
+    "title": "英国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 1.07%，比 2005 年减少0.31 个百分点。",
+    "body": "2018 年约为 1.07%，比 2005 年减少0.31 个百分点。\n\n2005 年为 1.38%，到 2010 年为 1.22%，2018 年为 1.07%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-fra",
+    "title": "法国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 2.5%，比 2005 年减少1.14 个百分点。",
+    "body": "2018 年约为 2.5%，比 2005 年减少1.14 个百分点。\n\n2005 年为 3.64%，到 2010 年为 2.91%，2018 年为 2.5%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-deu",
+    "title": "德国 · 农业就业占比是多少？",
+    "summary": "2018 年约为 1.25%，比 2005 年减少1.12 个百分点。",
+    "body": "2018 年约为 1.25%，比 2005 年减少1.12 个百分点。\n\n2005 年为 2.37%，到 2010 年为 1.65%，2018 年为 1.25%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-esp",
+    "title": "西班牙 · 农业就业占比是多少？",
+    "summary": "2018 年约为 4.2%，比 2005 年减少1.1 个百分点。",
+    "body": "2018 年约为 4.2%，比 2005 年减少1.1 个百分点。\n\n2005 年为 5.3%，到 2010 年为 4.2%，2018 年为 4.2%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-swe",
+    "title": "瑞典 · 农业就业占比是多少？",
+    "summary": "2018 年约为 1.73%，比 2005 年减少0.59 个百分点。",
+    "body": "2018 年约为 1.73%，比 2005 年减少0.59 个百分点。\n\n2005 年为 2.32%，到 2010 年为 2.1%，2018 年为 1.73%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-agriculture_workers_percent_of_employment-zaf",
+    "title": "南非 · 农业就业占比是多少？",
+    "summary": "2018 年约为 5.16%，比 2005 年减少1.86 个百分点。",
+    "body": "2018 年约为 5.16%，比 2005 年减少1.86 个百分点。\n\n2005 年为 7.02%，到 2010 年为 4.85%，2018 年为 5.16%。分母是所有就业人员。其他行业的岗位增加时，即使农业就业人数没变，这一比例也会下降。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--agriculture_workers_percent_of_employment--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-chn",
+    "title": "中国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 27.69%，比 2005 年增加7.73 个百分点。",
+    "body": "2018 年约为 27.69%，比 2005 年增加7.73 个百分点。\n\n2005 年为 19.96%，到 2010 年为 23.27%，2018 年为 27.69%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-jpn",
+    "title": "日本 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 64.48%，比 2005 年增加3.44 个百分点。",
+    "body": "2018 年约为 64.48%，比 2005 年增加3.44 个百分点。\n\n2005 年为 61.04%，到 2010 年为 62.75%，2018 年为 64.48%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-kor",
+    "title": "韩国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 50.19%，比 2005 年减少0.86 个百分点。",
+    "body": "2018 年约为 50.19%，比 2005 年减少0.86 个百分点。\n\n2005 年为 51.05%，到 2010 年为 50.25%，2018 年为 50.19%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-ind",
+    "title": "印度 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 15.19%，比 2005 年增加2.29 个百分点。",
+    "body": "2018 年约为 15.19%，比 2005 年增加2.29 个百分点。\n\n2005 年为 12.9%，到 2010 年为 13.59%，2018 年为 15.19%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-idn",
+    "title": "印度尼西亚 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 13.27%，比 2005 年增加1.14 个百分点。",
+    "body": "2018 年约为 13.27%，比 2005 年增加1.14 个百分点。\n\n2005 年为 12.13%，到 2010 年为 12.51%，2018 年为 13.27%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-tha",
+    "title": "泰国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 19.51%，比 2005 年增加5.05 个百分点。",
+    "body": "2018 年约为 19.51%，比 2005 年增加5.05 个百分点。\n\n2005 年为 14.46%，到 2010 年为 16.68%，2018 年为 19.51%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-vnm",
+    "title": "越南 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 16.79%，比 2005 年增加5.21 个百分点。",
+    "body": "2018 年约为 16.79%，比 2005 年增加5.21 个百分点。\n\n2005 年为 11.58%，到 2010 年为 13.2%，2018 年为 16.79%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-aus",
+    "title": "澳大利亚 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 60.94%，比 2005 年增加1.97 个百分点。",
+    "body": "2018 年约为 60.94%，比 2005 年增加1.97 个百分点。\n\n2005 年为 58.97%，到 2010 年为 59.24%，2018 年为 60.94%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-nzl",
+    "title": "新西兰 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 31.77%，比 2005 年增加1.7 个百分点。",
+    "body": "2018 年约为 31.77%，比 2005 年增加1.7 个百分点。\n\n2005 年为 30.07%，到 2010 年为 30.69%，2018 年为 31.77%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-usa",
+    "title": "美国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 46.07%，比 2005 年增加2 个百分点。",
+    "body": "2018 年约为 46.07%，比 2005 年增加2 个百分点。\n\n2005 年为 44.07%，到 2010 年为 44.5%，2018 年为 46.07%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-can",
+    "title": "加拿大 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 45.92%，比 2005 年增加2.51 个百分点。",
+    "body": "2018 年约为 45.92%，比 2005 年增加2.51 个百分点。\n\n2005 年为 43.41%，到 2010 年为 44.76%，2018 年为 45.92%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-bra",
+    "title": "巴西 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 42.63%，比 2005 年增加3.27 个百分点。",
+    "body": "2018 年约为 42.63%，比 2005 年增加3.27 个百分点。\n\n2005 年为 39.36%，到 2010 年为 40.46%，2018 年为 42.63%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-mex",
+    "title": "墨西哥 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 41.24%，比 2005 年增加0.91 个百分点。",
+    "body": "2018 年约为 41.24%，比 2005 年增加0.91 个百分点。\n\n2005 年为 40.33%，到 2010 年为 40.39%，2018 年为 41.24%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-arg",
+    "title": "阿根廷 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 42.85%，比 2005 年减少0.15 个百分点。",
+    "body": "2018 年约为 42.85%，比 2005 年减少0.15 个百分点。\n\n2005 年为 43%，到 2010 年为 43.62%，2018 年为 42.85%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-gbr",
+    "title": "英国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 26.9%，比 2005 年增加1.1 个百分点。",
+    "body": "2018 年约为 26.9%，比 2005 年增加1.1 个百分点。\n\n2005 年为 25.8%，到 2010 年为 26.12%，2018 年为 26.9%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-fra",
+    "title": "法国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 22.7%，比 2005 年增加0.32 个百分点。",
+    "body": "2018 年约为 22.7%，比 2005 年增加0.32 个百分点。\n\n2005 年为 22.38%，到 2010 年为 22.49%，2018 年为 22.7%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-deu",
+    "title": "德国 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 9.58%，比 2005 年增加0.65 个百分点。",
+    "body": "2018 年约为 9.58%，比 2005 年增加0.65 个百分点。\n\n2005 年为 8.93%，到 2010 年为 9.28%，2018 年为 9.58%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-esp",
+    "title": "西班牙 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 25.63%，比 2005 年增加2.73 个百分点。",
+    "body": "2018 年约为 25.63%，比 2005 年增加2.73 个百分点。\n\n2005 年为 22.9%，到 2010 年为 23.02%，2018 年为 25.63%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-swe",
+    "title": "瑞典 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 15.56%，比 2005 年增加1.74 个百分点。",
+    "body": "2018 年约为 15.56%，比 2005 年增加1.74 个百分点。\n\n2005 年为 13.82%，到 2010 年为 14.5%，2018 年为 15.56%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  },
+  {
+    "id": "sg-population_in_urban_agglomerations_m_1_million_percent_of_total-zaf",
+    "title": "南非 · 有多少人住在大型城市群？",
+    "summary": "2018 年约为 34.81%，比 2005 年增加5.1 个百分点。",
+    "body": "2018 年约为 34.81%，比 2005 年增加5.1 个百分点。\n\n2005 年为 29.71%，到 2010 年为 31.78%，2018 年为 34.81%。这组数据以 2000 年人口超过一百万的都市集聚区为统计范围，分母是全国人口。其他规模较小的城镇并未计入。\n\n根据 Gapminder Systema Globalis 历史数据整理，数值经四舍五入。",
+    "sourceTitle": "Gapminder · CC BY 4.0 · 中文整理",
+    "sourceURL": "https://github.com/open-numbers/ddf--gapminder--systema_globalis/blob/master/countries-etc-datapoints/ddf--datapoints--population_in_urban_agglomerations_m_1_million_percent_of_total--by--geo--time.csv"
+  }
+]

@@ -69,3 +69,23 @@
 }
 @media (hover: none) { .companion-surface .companion-tools { opacity: 1; pointer-events: auto; } }
 @media (prefers-reduced-motion: reduce) { .companion-surface, .companion-surface * { animation: none; transition: none; } }
+
+body:has(#artbreeze-artwork-container[data-available="true"]) #waitwiki-circular-icon { right: 74px; }
+.companion-surface[data-brief="true"] { height: auto !important; }
+.companion-surface[data-brief="true"] .companion-paper {
+  position: relative; inset: auto; width: 100%; height: auto; max-height: calc(100vh - 32px); padding: 30px 26px 22px;
+}
+.companion-surface[data-brief="true"] .companion-heading { font-size: 18px; margin: 0 0 8px; }
+.companion-surface[data-brief="true"] .companion-body { font-size: 15px; line-height: 1.55; }
+.companion-surface[data-brief="true"] .companion-source { margin-top: 12px; }
+.companion-surface .companion-menu button:disabled { opacity: .5; cursor: default; }
+.companion-surface .companion-title:focus-visible { outline-color: currentColor; }
+
+/* Keep short answers on the center wall, clear of the dark side columns. */
+.companion-surface[data-brief="true"] .gallery-environment > img { transform: scale(1.65); }
+.companion-surface .companion-caption[data-credit]:is(:hover, :focus-within)::before {
+  content: attr(data-credit); position: absolute; bottom: calc(100% + 6px); right: 0;
+  width: max-content; max-width: min(238px, calc(100vw - 100px)); padding: 8px 10px;
+  border-radius: 7px; white-space: pre-line; overflow-wrap: anywhere; color: var(--ink);
+  background: var(--paper); box-shadow: 0 2px 12px #0002; pointer-events: none; font-size: 12px;
+}

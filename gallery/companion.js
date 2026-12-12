@@ -16,7 +16,9 @@
     }
     async restore() {
       try { this.state = await message({ action: 'reading', operation: 'load' }); this.current = this.state.current?.item || null; this.sceneID = this.settings.sceneSelection === 'auto' ? this.state.current?.sceneID : this.settings.sceneSelection; this.session.locked = this.state.current?.locked === true; } catch { this.state = GalleryReading.empty(); }
-      if (this.kind === 'reading' && this.current && !this.settings.contentTypes.includes(this.current.type)) this.current = null;
+      if (this.kind === 'reading' && this.current && this.current.type !== 'curated' && !this.settings.contentTypes.includes(this.current.type)) {
+        this.current = null; this.session.locked = false;
+      }
     }
     createUI() {
       const u = this.ui, reading = this.kind === 'reading', prefix = reading ? 'waitwiki' : 'artbreeze';
@@ -43,20 +45,29 @@
         if (this.session.locked && this.session.busy) { this.session.revision++; this.setLoading(false); u.updateStatus.textContent = '已保留当前内容。'; }
         this.persist(); this.updateTools();
       });
-      const next = button(reading ? '换一条' : '换一幅', reading ? '换一条' : '换一幅', () => this.next());
+      const next = u.next = button(reading ? '换一条' : '换一幅', reading ? '换一条' : '换一幅', () => this.next());
       const settings = button('打开完整设置', '设置与最近内容', () => message({ action: 'openOptions' }));
       u.info = element('p', 'companion-rights');
       u.metadata = element('p', 'companion-metadata'); u.metadata.hidden = reading; if (!reading) u.metadata.tabIndex = 0;
-      menu.append(u.metadata, next, u.lock, settings, u.info); more.append(summary, menu);
+      menu.append(u.metadata, next, u.lock, settings, u.info);
+      if (!reading) {
+        u.note = element('p', 'companion-metadata'); u.note.tabIndex = 0;
+        u.read = button('读这幅画', '读这幅画', () => {
+          u.note.hidden = !u.note.hidden;
+          u.read.setAttribute('aria-expanded', String(!u.note.hidden));
+          if (!u.note.hidden) u.note.focus();
+        });
+        menu.insertBefore(u.read, next); menu.insertBefore(u.note, next);
+      } more.append(summary, menu);
       u.close = button('收起', '↑', () => this.session.close()); u.tools.append(u.favorite, more, u.close);
       u.frame.append(u.notice); u.container.append(u.frame, u.status, u.tools, u.updateStatus);
-      u.icon = button(reading ? '打开知涟' : '打开艺息', reading ? '知' : '艺', event => this.open({ focus: event.detail === 0 })); u.icon.id = prefix + '-circular-icon'; u.icon.className = 'companion-entry';
+      u.icon = button(reading ? '打开知涟' : '打开艺息', reading ? '知' : '艺', event => this.open({ focus: event.detail === 0 && document.activeElement === u.icon })); u.icon.id = prefix + '-circular-icon'; u.icon.className = 'companion-entry';
       document.body.append(u.container, u.icon);
       this.gallery = new G.Stage({ container: u.container, frame: u.frame, image: u.image, imageContainer: u.imageContainer, caption: u.caption, kind: this.kind });
     }
     bind() {
       const u = this.ui;
-      const interaction = () => { u.container.dataset.interaction = String(this.session.interacting); };
+      const interaction = () => { if (this.session.interacting) this.expand(); u.container.dataset.interaction = String(this.session.interacting); };
       u.container.addEventListener('pointerenter', () => { this.session.interact('pointer', true); interaction(); });
       u.container.addEventListener('pointerleave', () => { this.session.interact('pointer', false); interaction(); });
       u.container.addEventListener('focusin', () => { this.session.interact('focus', true); interaction(); });
@@ -70,7 +81,13 @@
       });
       u.icon.addEventListener('pointerenter', () => { if (this.settings.hoverToOpen) this.hoverTimer = setTimeout(() => this.open().catch(e => this.error(e)), 200); });
       u.icon.addEventListener('pointerleave', () => clearTimeout(this.hoverTimer));
-      u.frame.addEventListener('scroll', () => { if (!this.current || this.restoring) return; clearTimeout(this.scrollTimer); const id = this.current.id, offset = u.frame.scrollTop; this.scrollTimer = setTimeout(() => { this.state.positions[id] = offset; message({ action: 'reading', operation: 'progress', id, offset }).catch(() => {}); }, 180); }, { passive: true });
+      u.container.addEventListener('companion-yield', () => this.session.close(false));
+      u.frame.addEventListener('scroll', () => {
+        if (!this.current || this.brief || this.restoring || !this.session.visible) return;
+        clearTimeout(this.scrollTimer);
+        this.pendingProgress = { id: this.current.id, offset: u.frame.scrollTop };
+        this.scrollTimer = setTimeout(() => this.flushProgress(), 180);
+      }, { passive: true });
       document.addEventListener('keydown', e => {
         if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229 || e.repeat || e.shiftKey || e.ctrlKey || e.metaKey || e.altKey || u.container.contains(e.target) || e.target === u.icon) return;
         const target = e.target;
@@ -89,7 +106,7 @@
           for (const [key, change] of Object.entries(changes)) values[key] = change.newValue;
           this.settings = G.preferences(values, this.kind);
           if (old.sceneSelection !== this.settings.sceneSelection) { this.sceneID = G.chooseScene({ selection: this.settings.sceneSelection, kind: this.kind })?.id; this.persist(); }
-          if (this.kind === 'reading' && this.current && !this.settings.contentTypes.includes(this.current.type)) { this.current = null; this.session.close(); }
+          if (this.kind === 'reading' && this.current && this.current.type !== 'curated' && !this.settings.contentTypes.includes(this.current.type)) { this.current = null; this.session.locked = false; this.session.close(); }
           this.applySettings();
         }
         if (area === 'local' && changes.reading_state_v2) {
@@ -98,7 +115,8 @@
         }
         if (area === 'local' && changes.reading_selection_v2?.newValue) this.pendingSelection = changes.reading_selection_v2.newValue.id;
       });
-      window.addEventListener('pagehide', e => { if (!e.persisted) { this.gallery.destroy(); this.session.destroy(); clearTimeout(this.hoverTimer); } });
+      window.addEventListener('pagehide', e => { this.flushProgress(); if (!e.persisted) { this.gallery.destroy(); this.session.destroy(); clearTimeout(this.hoverTimer); } });
+      document.addEventListener('fullscreenchange', () => { if (document.fullscreenElement) this.session.close(false); });
       document.addEventListener('visibilitychange', () => { if (document.hidden) this.session.close(false); });
     }
     detectPlatform() { return location.protocol === 'https:' && ContentProviders.supported(location.origin + (location.hostname === 'x.com' ? location.pathname : '/')); }
@@ -106,15 +124,53 @@
       if (!(target instanceof Element)) return false;
       return !!target.closest('#prompt-textarea, [data-testid="prompt-textarea"], [data-testid="composer-text-input"], .ProseMirror, rich-textarea, textarea:not([type="search"]), [contenteditable="true"][role="textbox"], [contenteditable="true"][data-placeholder], .tiptap');
     }
-    start() { if (document.hidden || !document.hasFocus()) return; this.session.begin().catch(e => this.error(e)); }
-    async requestContent() {
-      if (this.kind === 'art') {
-        const works = await message({ action: 'content', operation: 'catalogue' });
-        const choices = works.filter(x => x.id !== this.current?.id);
-        return (choices.length ? choices : works)[Math.floor(Math.random() * (choices.length || works.length))];
+    sibling() {
+      return document.getElementById?.(this.kind === 'art' ? 'waitwiki-card-container' : 'artbreeze-artwork-container');
+    }
+    start() {
+      if (document.hidden || document.fullscreenElement || !document.hasFocus() || !this.settings.enabled) return;
+      const ours = this.ui.container, other = this.sibling();
+      if (other?.dataset.available === 'true') {
+        // Isolated extension worlds share only presentation flags. Two listeners
+        // for the same submit must agree before either begins an async draw.
+        if (!other.hidden) return;
+        if (ours.hidden) {
+          const latest = Math.max(+ours.dataset.lastShow || 0, +other.dataset.lastShow || 0);
+          if (Date.now() - latest < 850) return;
+          if (latest ? +ours.dataset.lastShow === latest : this.kind === 'reading') return;
+        }
       }
-      const types = this.settings.contentTypes, type = types[Math.floor(Math.random() * types.length)];
-      return message({ action: 'content', operation: 'knowledge', type, exclude: this.current?.id });
+      if (!this.session.interacting && !this.session.busy) {
+        ours.dataset.lastShow = String(Date.now());
+        this.brief = this.settings.autoHideEnabled && !this.session.locked;
+      }
+      this.session.begin().catch(e => this.error(e));
+    }
+    flushProgress() {
+      if (!this.pendingProgress) return;
+      clearTimeout(this.scrollTimer);
+      const { id, offset } = this.pendingProgress;
+      this.pendingProgress = null;
+      this.state.positions[id] = offset;
+      message({ action: 'reading', operation: 'progress', id, offset }).catch(() => {});
+    }
+    expand() {
+      if (!this.brief) return;
+      this.brief = false;
+      if (this.kind !== 'reading' || !this.current) return;
+      this.ui.container.dataset.brief = 'false';
+      this.ui.content.textContent = this.current.content;
+      this.restoreOffset(this.current.id);
+    }
+    restoreOffset(id) {
+      this.restoring = true;
+      requestAnimationFrame(() => {
+        if (this.current?.id === id && this.session.visible) this.ui.frame.scrollTop = this.brief ? 0 : this.state.positions[id] || 0;
+        this.restoring = false;
+      });
+    }
+    async requestContent() {
+      return message({ action: 'content', operation: 'draw', exclude: this.current?.id });
     }
     async prepareCycle(force = false) {
       const revision = ++this.loadRevision, sessionRevision = this.session?.revision;
@@ -126,13 +182,14 @@
       // A replacement is ready before the displayed work and scroll position change.
       const artwork = force && this.kind === 'art' ? await this.loadArtwork(candidate) : null;
       if (revision !== this.loadRevision || sessionRevision !== this.session?.revision) return;
+      this.flushProgress();
       this.current = candidate;
       if (artwork) this.preparedArtwork = artwork;
       const input = { kind: this.kind, selection: this.settings.sceneSelection, palette: this.palette || 'neutral', aspect: this.ui.image?.naturalWidth / this.ui.image?.naturalHeight || 1 };
       this.previousSceneID = this.sceneID;
       this.needsScene = this.settings.galleryEnabled;
       this.sceneID = this.settings.galleryEnabled ? G.nextScene(input, this.sceneID)?.id : this.sceneID;
-      if (old?.id !== this.current.id) this.ui.frame.scrollTop = 0;
+      if (old?.id !== this.current.id) { this.restoring = true; this.ui.frame.scrollTop = 0; }
     }
     async loadArtwork(item) {
       const pixels = Math.ceil(this.settings.panelWidth * devicePixelRatio);
@@ -163,7 +220,12 @@
       const source = G.safeURL(item.url);
       if (this.kind === 'art') {
         u.artist.textContent = item.artist; u.title.title = item.title; u.artist.title = item.artist;
+        u.title.setAttribute?.('aria-label', [item.title, item.artist].filter(Boolean).join(' · '));
         u.metadata.textContent = item.title + (item.artist ? '\n' + item.artist : '');
+        if (u.note) {
+          u.read.hidden = !item.content; u.note.hidden = true; u.read.setAttribute('aria-expanded', 'false');
+          u.note.textContent = [item.summary, item.content].filter(Boolean).join('\n\n');
+        }
         if (source) u.title.href = source; else u.title.removeAttribute('href');
         try {
           const artwork = prepared ? this.preparedArtwork : await this.loadArtwork(item), { data, image } = artwork;
@@ -183,14 +245,15 @@
           u.status.textContent = '画作暂时无法加载。可稍后重开，或从“更多操作”换一幅。';
         }
       } else {
-        u.content.textContent = item.content;
+        this.brief = !!(this.brief && !this.session.interacting);
+        u.container.dataset.brief = String(this.brief);
+        u.content.textContent = this.brief ? item.summary || item.content.match(/^[^。！？\n]{1,95}[。！？]?/u)?.[0] || item.content.slice(0, 96) : item.content;
         u.source.textContent = '来源：' + item.source; u.source.hidden = !this.settings.showSourceInfo && !this.requiresAttribution();
         if (source) u.source.href = source; else u.source.removeAttribute('href');
       }
       if (revision !== this.session.revision || !this.session.visible) return;
       this.gallery.apply(this.settings); this.gallery.updateContent(item, this.palette, this.sceneID);
-      this.restoring = true;
-      requestAnimationFrame(() => { if (this.current?.id === item.id) u.frame.scrollTop = this.state.positions[item.id] || 0; this.restoring = false; });
+      this.restoreOffset(item.id);
       this.updateTools(); await this.persist();
     }
     setLoading(value) {
@@ -198,6 +261,7 @@
       this.ui.container.dataset.loading = String(value);
     }
     hideUI() {
+      this.flushProgress(); this.brief = false; this.restoring = false;
       const u = this.ui, restoreFocus = u.container.contains(document.activeElement);
       u.container.hidden = true; u.icon.hidden = !this.settings.enabled || !this.settings.showIcon;
       this.setLoading(false); u.status.textContent = ''; u.updateStatus.textContent = '';
@@ -205,6 +269,7 @@
       if (restoreFocus && !u.icon.hidden) u.icon.focus({ preventScroll: true });
     }
     applySettings() {
+      this.ui.container.dataset.available = String(this.settings.enabled);
       this.session.configure(this.settings); this.gallery.apply(this.settings); this.gallery.updateContent(this.current || {}, this.palette, this.sceneID);
       if (!this.session.visible) this.ui.icon.hidden = !this.settings.enabled || !this.settings.showIcon;
       if (this.ui.source) this.ui.source.hidden = !this.settings.showSourceInfo && !this.requiresAttribution();
@@ -214,6 +279,7 @@
       try { const value = await message({ action: 'reading', operation: 'record', item: this.current, sceneID: this.sceneID, locked: this.session.locked }); this.state = value; } catch { this.ui.notice.textContent = '当前内容可继续阅读，本地保存暂不可用。'; this.ui.notice.hidden = false; }
     }
     updateTools() {
+      this.ui.next.disabled = this.session.locked;
       this.ui.favorite.disabled = !this.current; this.ui.lock.disabled = !this.current;
       const favorite = this.state.favorites.some(x => x.id === this.current?.id);
       this.ui.favorite.textContent = favorite ? '♥' : '♡'; this.ui.favorite.setAttribute('aria-pressed', String(favorite));
@@ -227,8 +293,12 @@
     async open({ focus = false } = {}) {
       const initiator = document.activeElement;
       await this.ready;
+      if (!this.settings.enabled) return;
+      const peer = this.sibling();
+      if (peer?.dataset.available === 'true') peer.dispatchEvent(new Event('companion-yield'));
+      this.brief = false;
       if (this.session.busy) { this.session.revision++; this.setLoading(false); this.ui.updateStatus.textContent = ''; }
-      if (this.pendingSelection) { const state = await message({ action: 'reading', operation: 'load' }); const item = [...state.recent, ...state.favorites].find(x => x.id === this.pendingSelection); if (item) { this.current = item; this.sceneID = null; } this.pendingSelection = null; }
+      if (this.pendingSelection) { const state = await message({ action: 'reading', operation: 'load' }); const item = [...state.recent, ...state.favorites].find(x => x.id === this.pendingSelection); if (item && item.id !== this.current?.id) { this.flushProgress(); this.session.locked = false; this.current = item; this.sceneID = null; } this.pendingSelection = null; }
       const opening = this.session.open();
       if (focus && this.session.visible && (document.activeElement === initiator || document.activeElement === document.body)) {
         this.ui.container.hidden = false; this.ui.icon.hidden = true;
@@ -237,9 +307,10 @@
       await opening;
     }
     async next() {
-      if (!this.settings.enabled) return;
+      if (!this.settings.enabled || this.session.locked) return;
+      this.brief = false;
       const revision = ++this.session.revision, u = this.ui;
-      this.session.locked = false; this.session.visible = true; this.setLoading(true);
+      this.session.visible = true; this.setLoading(true);
       u.container.hidden = false; u.icon.hidden = true;
       u.updateStatus.textContent = this.kind === 'art' ? '正在准备下一幅画…' : '正在准备下一条内容…';
       const details = u.container.querySelector('details'), moveFocus = details.contains(document.activeElement);
